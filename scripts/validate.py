@@ -5,10 +5,17 @@ import re
 import sys
 from pathlib import Path
 
+# Tyranor Next 已接入的引擎。其他编号当作新引擎，需要写 name 和 vndbListUrl。
 ENGINES = {
-    "AGE", "AI5WIN", "EASYRPG", "GODOT3", "GODOT4", "IMPACTO", "MAJIRO", "MINORI", "N2SYSTEM", "QLIE",
-    "RENPY", "RPGMAKER", "RUFFLE", "SHIINARIO", "YURIS",
+    "AGE", "AI5WIN", "ARTEMIS", "AVG32", "CATSYSTEM2", "CMVS", "EASYRPG", "ETHORNELL", "FVP", "GODOT3", "GODOT4",
+    "IMPACTO", "KIRIKIRI", "MAJIRO", "MINORI", "N2SYSTEM", "NINTENDO_SWITCH", "ONS", "PSP", "QLIE", "REALLIVE",
+    "RENPY", "RPGMAKER", "RPG_MV", "RUFFLE", "SHIINARIO", "SIGLUS", "SOFTPAL", "SYSTEMNNN", "TYRANO", "UK2",
+    "WEB_OTHER", "XSYS35", "XSYS4", "YURIS",
 }
+ENGINE_FIELDS = {"name", "category", "vndbListUrl", "fullySupported", "source", "works"}
+CATEGORIES = ("GAL", "RPGM", "CONSOLE", "WEB")
+ENGINE_ID = re.compile(r"[A-Z][A-Z0-9_]{1,31}")
+VNDB_LIST = re.compile(r"https://vndb\.org/r\?f=[A-Za-z0-9_-]{2,200}")
 FIELDS = ("title", "latinTitle", "chineseTitle", "releaseYear", "developer", "vndbId")
 NULLABLE = {"chineseTitle", "developer"}
 SOURCE = re.compile(r"https://github\.com/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/\S+")
@@ -41,6 +48,35 @@ def check_work(work, where):
     return errors
 
 
+def check_engine(engine, record):
+    """检查引擎本身的字段；作品在 check 里逐条检查。"""
+    errors = []
+    unknown = sorted(set(record) - ENGINE_FIELDS)
+    if unknown:
+        errors.append(f"{engine}：不认识的字段 {', '.join(unknown)}")
+    if not ENGINE_ID.fullmatch(engine):
+        errors.append(f"{engine}：引擎编号只能用大写字母、数字和下划线，以字母开头")
+    if engine not in ENGINES and ("name" not in record or "vndbListUrl" not in record):
+        errors.append(f"{engine}：不在已接入的引擎里。新引擎要写 name 和 vndbListUrl，否则请检查编号是否写错")
+    name = record.get("name", "-")
+    if not isinstance(name, str) or not name.strip() or name != name.strip():
+        errors.append(f"{engine}：name 应为非空文字，首尾不能有空格")
+    if record.get("category", "GAL") not in CATEGORIES:
+        errors.append(f"{engine}：category 只能是 {'、'.join(CATEGORIES)}")
+    if "vndbListUrl" in record and not VNDB_LIST.fullmatch(str(record["vndbListUrl"])):
+        errors.append(f"{engine}：vndbListUrl 应为 https://vndb.org/r?f= 开头的发行列表链接")
+    if not isinstance(record.get("fullySupported", False), bool):
+        errors.append(f"{engine}：fullySupported 只能是 true 或 false")
+    works = record.get("works", [])
+    if not isinstance(works, list) or ("works" in record and not works):
+        errors.append(f"{engine}：works 应为非空列表，没有实测游戏就不写")
+    if works and not SOURCE.fullmatch(str(record.get("source"))):
+        errors.append(f"{engine}：有 works 时，source 应为固定到提交号的 GitHub 文件链接")
+    if engine in ENGINES and not works and "vndbListUrl" not in record and record.get("fullySupported") is not True:
+        errors.append(f"{engine}：没有任何有效内容，请删掉整段")
+    return errors
+
+
 def check(data):
     if not isinstance(data, dict) or type(data.get("schemaVersion")) is not int or data["schemaVersion"] != 1:
         return ["schemaVersion 必须是 1"]
@@ -50,16 +86,12 @@ def check(data):
     errors = []
     seen = {}
     for engine, record in engines.items():
-        if engine not in ENGINES:
-            errors.append(f"{engine}：不认识的引擎编号")
         if not isinstance(record, dict):
             errors.append(f"{engine}：应为对象")
             continue
-        if not SOURCE.fullmatch(str(record.get("source"))):
-            errors.append(f"{engine}：source 应为固定到提交号的 GitHub 文件链接")
-        works = record.get("works")
-        if not isinstance(works, list) or not works:
-            errors.append(f"{engine}：works 不能为空，没有实测游戏的引擎不用写")
+        errors += check_engine(engine, record)
+        works = record.get("works", [])
+        if not isinstance(works, list):
             continue
         for index, work in enumerate(works, 1):
             title = work.get("title") if isinstance(work, dict) else None
@@ -88,7 +120,7 @@ def main():
     if errors:
         print("\n".join(errors))
         return 1
-    print(f"通过：{len(data['engines'])} 个引擎，{sum(len(r['works']) for r in data['engines'].values())} 部作品")
+    print(f"通过：{len(data['engines'])} 个引擎，{sum(len(r.get('works', [])) for r in data['engines'].values())} 部作品")
     return 0
 
 
