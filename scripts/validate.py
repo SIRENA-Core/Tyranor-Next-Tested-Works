@@ -12,6 +12,15 @@ ENGINES = {
     "RENPY", "RPGMAKER", "RPG_MV", "RUFFLE", "SHIINARIO", "SIGLUS", "SOFTPAL", "SYSTEMNNN", "TYRANO", "UK2",
     "WEB_OTHER", "XSYS35", "XSYS4", "YURIS",
 }
+# App 自带 VNDB 作品列表的只有视觉小说引擎，这些引擎没有。
+NO_VNDB_LIST = {
+    "EASYRPG", "GODOT3", "GODOT4", "NINTENDO_SWITCH", "PSP", "RPGMAKER", "RPG_MV", "RUFFLE", "TYRANO", "WEB_OTHER",
+}
+# App 内部编号，引擎页上没有单独的条目，写了也不会显示。
+HIDDEN = {
+    "RPG_MZ": "请写在 RPG_MV 里", "VN": "请写在 WEB_OTHER 里",
+    "PC": "App 不显示它", "ANDROID_APP": "App 不显示它", "RUNTIME_MODULE": "App 不显示它", "UNKNOWN": "App 不显示它",
+}
 ENGINE_FIELDS = {"name", "category", "vndbListUrl", "fullySupported", "source", "works"}
 CATEGORIES = ("GAL", "RPGM", "CONSOLE", "WEB")
 ENGINE_ID = re.compile(r"[A-Z][A-Z0-9_]{1,31}")
@@ -56,7 +65,9 @@ def check_engine(engine, record):
         errors.append(f"{engine}：不认识的字段 {', '.join(unknown)}")
     if not ENGINE_ID.fullmatch(engine):
         errors.append(f"{engine}：引擎编号只能用大写字母、数字和下划线，以字母开头")
-    if engine not in ENGINES and ("name" not in record or "vndbListUrl" not in record):
+    if engine in HIDDEN:
+        errors.append(f"{engine}：不能用这个编号，{HIDDEN[engine]}")
+    elif engine not in ENGINES and ("name" not in record or "vndbListUrl" not in record):
         errors.append(f"{engine}：不在已接入的引擎里。新引擎要写 name 和 vndbListUrl，否则请检查编号是否写错")
     name = record.get("name", "-")
     if not isinstance(name, str) or not name.strip() or name != name.strip():
@@ -67,6 +78,8 @@ def check_engine(engine, record):
         errors.append(f"{engine}：vndbListUrl 应为 https://vndb.org/r?f= 开头的发行列表链接")
     if not isinstance(record.get("fullySupported", False), bool):
         errors.append(f"{engine}：fullySupported 只能是 true 或 false")
+    if record.get("fullySupported") is True and engine in NO_VNDB_LIST and "vndbListUrl" not in record:
+        errors.append(f"{engine}：App 没有自带它的 VNDB 作品列表，写 fullySupported 时要同时写 vndbListUrl")
     works = record.get("works", [])
     if not isinstance(works, list) or ("works" in record and not works):
         errors.append(f"{engine}：works 应为非空列表，没有实测游戏就不写")
@@ -85,11 +98,16 @@ def check(data):
         return ["engines 不能为空"]
     errors = []
     seen = {}
+    names = {}
     for engine, record in engines.items():
         if not isinstance(record, dict):
             errors.append(f"{engine}：应为对象")
             continue
         errors += check_engine(engine, record)
+        name = str(record.get("name", engine)).casefold()
+        if name in names:
+            errors.append(f"{engine}：name 与 {names[name]} 重复")
+        names.setdefault(name, engine)
         works = record.get("works", [])
         if not isinstance(works, list):
             continue

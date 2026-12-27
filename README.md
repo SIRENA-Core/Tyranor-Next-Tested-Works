@@ -41,7 +41,7 @@
 | 字段 | 说明 |
 | --- | --- |
 | `works`、`source` | 实测作品和出处 |
-| `fullySupported` | 写 `true` 表示作品都支持：App 不再显示「已测试游戏」，VNDB 作品列表下注明「都支持」。`works` 可以留着，改回 `false` 就恢复 |
+| `fullySupported` | 写 `true` 表示作品都支持：App 不再显示「已测试游戏」，VNDB 作品列表下注明「都支持」。`works` 可以留着，改回 `false` 就恢复。`EASYRPG`、`GODOT3`、`GODOT4`、`NINTENDO_SWITCH`、`PSP`、`RPGMAKER`、`RPG_MV`、`RUFFLE`、`TYRANO`、`WEB_OTHER` 没有自带 VNDB 作品列表，要同时写 `vndbListUrl` |
 | `vndbListUrl` | VNDB 作品列表的地址。已接入的引擎不写就用 App 自带的 |
 | `name`、`category` | 只对新引擎有用，见下文 |
 
