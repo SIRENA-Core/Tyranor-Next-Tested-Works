@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "engines": {
+    "AGE": {
+      "source": "https://github.com/SIRENA-Core/Tyranor-Next-AGE/blob/3ffa5d74aa43bbe1458281834c7af3ba08582d8b/README.md",
+      "works": [
+        {
+          "title": "戦女神ZERO",
+          "latinTitle": "Ikusa Megami Zero",
+          "chineseTitle": "战女神ZERO",
+          "releaseYear": 2008,
+          "developer": "Eushully",
+          "vndbId": "v768"
+        },
+        {
+          "title": "戦女神VERITA",
+          "latinTitle": "Ikusa Megami VERITA",
+          "chineseTitle": "战女神VERITA",
+          "releaseYear": 2010,
+          "developer": "Eushully",
+          "vndbId": "v2836"
+        },
+        {
+          "title": "神採りアルケミーマイスター",
+          "latinTitle": "Kamidori Alchemy Meister",
+          "chineseTitle": "神采炼金大师",
+          "releaseYear": 2011,
+          "developer": "Eushully",
+          "vndbId": "v5652"
+        },
+        {
+          "title": "創刻のアテリアル",
+          "latinTitle": "Soukoku no Arterial",
+          "chineseTitle": "创刻的动脉",
+          "releaseYear": 2012,
+          "developer": "Eushully",
+          "vndbId": "v8424"
+        },
+        {
+          "title": "魔導巧殻 ～闇の月女神は導国で詠う～",
+          "latinTitle": "Madou Koukaku",
+          "chineseTitle": "魔导巧壳 ～暗之月女神在导国咏唱～",
+          "releaseYear": 2013,
+          "developer": "Eushully",
+          "vndbId": "v11620"
+        }
+      ]
+    },
+    "IMPACTO": {
+      "source": "https://github.com/SIRENA-Core/Tyranor-Next-MAGES/blob/f9918520716a58d2b2c4c67f882f5a6f1d583e01/README.md",
+      "works": [
+        {
+          "title": "メモリーズオフ6 ～T-wave～",
+          "latinTitle": "Memories Off 6 ~T-Wave~",
+          "chineseTitle": "秋之回忆6 ～三角波澜～",
+          "releaseYear": 2008,
+          "developer": "MAGES.",
+          "vndbId": "v1646"
+        },
+        {
+          "title": "カオスヘッド ノア",
+          "latinTitle": "CHAOS;HEAD NOAH",
+          "chineseTitle": "混沌头脑 NOAH",
+          "releaseYear": 2009,
+          "developer": "MAGES. / NITRO PLUS",
+          "vndbId": "v22505"
+        },
+        {
+          "title": "シュタインズ・ゲート",
+          "latinTitle": "STEINS;GATE",
+          "chineseTitle": "命运石之门",
+          "releaseYear": 2009,
+          "developer": "MAGES. / NITRO PLUS",
+          "vndbId": "v2002"
+        },
+        {
+          "title": "シュタインズ・ゲート ゼロ",
+          "latinTitle": "STEINS;GATE 0",
+          "chineseTitle": "命运石之门 0",
+          "releaseYear": 2015,
+          "developer": "MAGES.",
+          "vndbId": "v17102"
+        }
+      ]
+    },
+    "SHIINARIO": {
+      "source": "https://github.com/SIRENA-Core/Tyranor-Next-ShiinaRio/blob/c74ce27e553a1f7e41766a579ceb9fce0bf8577b/README.md",
+      "works": [
+        {
+          "title": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？",
+          "latinTitle": "NUKITASHI",
+          "chineseTitle": "拔作岛",
+          "releaseYear": 2018,
+          "developer": "Qruppo",
+          "vndbId": "v22899"
+        }
+      ]
+    },
+    "MINORI": {
+      "source": "https://github.com/SIRENA-Core/Tyranor-Next-Minori/blob/0996de89c801b08709109cb952ea1ff69f8a0934/README.md",
+      "works": [
+        {
+          "title": "ef - the first tale.",
+          "latinTitle": "ef - the first tale.",
+          "chineseTitle": "悠久之翼 前篇",
+          "releaseYear": 2006,
+          "developer": "minori",
+          "vndbId": "r389"
+        },
+        {
+          "title": "ef - the latter tale.",
+          "latinTitle": "ef - the latter tale.",
+          "chineseTitle": "悠久之翼 后篇",
+          "releaseYear": 2008,
+          "developer": "minori",
+          "vndbId": "r599"
+        },
+        {
+          "title": "eden*",
+          "latinTitle": "eden*",
+          "chineseTitle": "伊甸园",
+          "releaseYear": 2009,
+          "developer": "minori",
+          "vndbId": "v1286"
+        },
+        {
+          "title": "すぴぱら STORY #01",
+          "latinTitle": "Supipara Chapter 1",
+          "chineseTitle": "魔女爱丽丝 STORY #01",
+          "releaseYear": 2012,
+          "developer": "minori",
+          "vndbId": "r13349"
+        },
+        {
+          "title": "夏空のペルセウス",
+          "latinTitle": "Natsuzora no Perseus",
+          "chineseTitle": "夏空的英仙座",
+          "releaseYear": 2012,
+          "developer": "minori",
+          "vndbId": "v10597"
+        },
+        {
+          "title": "ソレヨリノ前奏詩",
+          "latinTitle": "Soreyori no Prologue",
+          "chineseTitle": "永不落幕的前奏诗",
+          "releaseYear": 2015,
+          "developer": "minori",
+          "vndbId": "v15637"
+        },
+        {
+          "title": "ソレヨリノ前奏詩（プロローグ） アペンドH",
+          "latinTitle": "Soreyori no Prologue [BugBug Append H]",
+          "chineseTitle": "永不落幕的前奏诗 序曲（附录）",
+          "releaseYear": 2015,
+          "developer": null,
+          "vndbId": "r40718"
+        },
+        {
+          "title": "トリノライン：ジェネシス",
+          "latinTitle": "TRINOLINE: GENESIS",
+          "chineseTitle": "特里诺兰：创世纪",
+          "releaseYear": 2018,
+          "developer": "minori",
+          "vndbId": "v21295"
+        },
+        {
+          "title": "すぴぱら STORY #02",
+          "latinTitle": "Supipara Chapter 2",
+          "chineseTitle": "魔女爱丽丝 STORY #02",
+          "releaseYear": 2018,
+          "developer": "minori",
+          "vndbId": "r53025"
+        }
+      ]
+    },
+    "MAJIRO": {
+      "source": "https://github.com/SIRENA-Core/Tyranor-Next-Majiro/blob/125ef93f081cc113623dc747d114d37fab1e401b/README.md",
+      "works": [
+        {
+          "title": "ナルキッソス 1st & 2nd",
+          "latinTitle": "Narcissu 1st & 2nd",
+          "chineseTitle": "水仙 1st & 2nd",
+          "releaseYear": 2005,
+          "developer": "Stage-nana",
+          "vndbId": "v10"
+        },
+        {
+          "title": "120円の春",
+          "latinTitle": "¥120 Spring",
+          "chineseTitle": "120日元之春",
+          "releaseYear": 2005,
+          "developer": "NekoNeko Soft",
+          "vndbId": "v2585"
+        },
+        {
+          "title": "ナルキッソス ヒメコのエピローグ",
+          "latinTitle": "Narcissu: Himeko's Epilogue",
+          "chineseTitle": "水仙：姬子的终章",
+          "releaseYear": 2010,
+          "developer": "Stage-nana",
+          "vndbId": "v18736"
+        },
+        {
+          "title": "ナルキッソス 0 -ZERO-",
+          "latinTitle": "Narcissu: Zero",
+          "chineseTitle": "水仙 Zero",
+          "releaseYear": 2010,
+          "developer": "Stage-nana",
+          "vndbId": "v18738"
+        },
+        {
+          "title": "双子座のパラドクス",
+          "latinTitle": "Futagoza no Paradox",
+          "chineseTitle": "双子座的悖论",
+          "releaseYear": 2013,
+          "developer": "Cotton Soft",
+          "vndbId": "v11865"
+        },
+        {
+          "title": "ナルキッソス -スミレ-",
+          "latinTitle": "Narcissu: Sumire",
+          "chineseTitle": "水仙：堇",
+          "releaseYear": 2015,
+          "developer": "Stage-nana",
+          "vndbId": "v18739"
+        },
+        {
+          "title": "ナルキッソス 小さなイリス",
+          "latinTitle": "Narcissu: A Little Iris",
+          "chineseTitle": "水仙：小小鸢尾花",
+          "releaseYear": 2016,
+          "developer": null,
+          "vndbId": "r44151"
+        }
+      ]
+    },
+    "N2SYSTEM": {
+      "source": "https://github.com/SIRENA-Core/Tyranor-Next-N2System/blob/17e04c6ce8cc799639564278d77ffde18e3c3a18/docs/validation.md",
+      "works": [
+        {
+          "title": "鬼哭街（2002）",
+          "latinTitle": "Kikokugai: The Cyber Slayer (2002)",
+          "chineseTitle": "鬼哭街（2002 原版）",
+          "releaseYear": 2002,
+          "developer": "NITRO PLUS",
+          "vndbId": "r464"
+        },
+        {
+          "title": "斬魔大聖デモンベイン",
+          "latinTitle": "Demonbane",
+          "chineseTitle": "斩魔大圣 Demonbane",
+          "releaseYear": 2003,
+          "developer": "NITRO PLUS",
+          "vndbId": "v231"
+        },
+        {
+          "title": "装甲悪鬼村正",
+          "latinTitle": "Full Metal Daemon: Muramasa",
+          "chineseTitle": "装甲恶鬼村正",
+          "releaseYear": 2009,
+          "developer": "NITRO PLUS",
+          "vndbId": "v2016"
+        },
+        {
+          "title": "装甲悪鬼村正 邪念編",
+          "latinTitle": "Full Metal Daemon: Muramasa Jyanen-hen",
+          "chineseTitle": "装甲恶鬼村正 邪念篇",
+          "releaseYear": 2010,
+          "developer": "NITRO PLUS",
+          "vndbId": "v4707"
+        },
+        {
+          "title": "鬼哭街（2011）",
+          "latinTitle": "Kikokugai - The Cyber Slayer (2011)",
+          "chineseTitle": "鬼哭街（重置版）",
+          "releaseYear": 2011,
+          "developer": "NITRO PLUS",
+          "vndbId": "r13315"
+        }
+      ]
+    },
+    "AI5WIN": {
+      "source": "https://github.com/SIRENA-Core/Tyranor-Next-AI5WIN/blob/dcd2c171e3b0048a1733b3cfea41dfe1edfe0de7/CHANGELOG.md",
+      "works": [
+        {
+          "title": "この世の果てで恋を唄う少女YU-NO",
+          "latinTitle": "YU-NO",
+          "chineseTitle": "在世界尽头咏唱恋曲的少女YU-NO",
+          "releaseYear": 1996,
+          "developer": "elf",
+          "vndbId": "v1377"
+        },
+        {
+          "title": "臭作",
+          "latinTitle": "Shuusaku",
+          "chineseTitle": null,
+          "releaseYear": 1998,
+          "developer": "elf",
+          "vndbId": "v1130"
+        }
+      ]
+    },
+    "QLIE": {
+      "source": "https://github.com/SIRENA-Core/Tyranor-Next-QLIE/blob/3c3088eefe5cbd6ba8847d6d3f6962115f3ffd66/SUPPORTED-WORKS.md",
+      "works": [
+        {
+          "title": "死神の接吻は別離の味",
+          "latinTitle": "Shinigami no Kiss wa Wakare no Aji",
+          "chineseTitle": "死神之吻乃离别之味",
+          "releaseYear": 2009,
+          "developer": "ALcot Honey Comb",
+          "vndbId": "v1660"
+        },
+        {
+          "title": "美少女万華鏡 -呪われし伝説の少女-",
+          "latinTitle": "Bishoujo Mangekyou -Norowareshi Densetsu no Shoujo-",
+          "chineseTitle": "美少女万华镜 -被诅咒之传说少女-",
+          "releaseYear": 2011,
+          "developer": "ωstar",
+          "vndbId": "v8038"
+        },
+        {
+          "title": "七つのふしぎの終わるとき",
+          "latinTitle": "Nanatsu no Fushigi no Owaru Toki",
+          "chineseTitle": "七之不思议终结之时",
+          "releaseYear": 2011,
+          "developer": "etude",
+          "vndbId": "v7023"
+        },
+        {
+          "title": "美少女万華鏡 -忘れな草と永遠の少女-",
+          "latinTitle": "Bishoujo Mangekyou -Wasurenagusa to Eien no Shoujo-",
+          "chineseTitle": "美少女万华镜 -勿忘草与永远的少女-",
+          "releaseYear": 2012,
+          "developer": "ωstar",
+          "vndbId": "v11071"
+        },
+        {
+          "title": "月に寄りそう乙女の作法",
+          "latinTitle": "Tsuki ni Yorisou Otome no Sahou",
+          "chineseTitle": "近月少女的礼仪",
+          "releaseYear": 2012,
+          "developer": "Navel",
+          "vndbId": "v10680"
+        },
+        {
+          "title": "恋剣乙女",
+          "latinTitle": "Koiken Otome",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Eufonie",
+          "vndbId": "v10608"
+        },
+        {
+          "title": "乙女理論とその周辺 -Ecole de Paris-",
+          "latinTitle": "Otome Riron to Sono Shuuhen -Ecole de Paris-",
+          "chineseTitle": "少女理论及其周边 -École de Paris-",
+          "releaseYear": 2013,
+          "developer": "Navel",
+          "vndbId": "v12246"
+        },
+        {
+          "title": "美少女万華鏡 -かつて少女だった君へ-",
+          "latinTitle": "Bishoujo Mangekyou -Katsute Shoujo Datta Kimi e-",
+          "chineseTitle": "美少女万华镜 -献给曾经是少女的你-",
+          "releaseYear": 2014,
+          "developer": "ωstar",
+          "vndbId": "v14240"
+        },
+        {
+          "title": "月に寄りそう乙女の作法2",
+          "latinTitle": "Tsuki ni Yorisou Otome no Sahou 2",
+          "chineseTitle": "近月少女的礼仪2",
+          "releaseYear": 2014,
+          "developer": "Navel",
+          "vndbId": "v15293"
+        },
+        {
+          "title": "美少女万華鏡 -神が造りたもうた少女たち-",
+          "latinTitle": "Bishoujo Mangekyou -Kami ga Tsukuritamouta Shoujo-tachi-",
+          "chineseTitle": "美少女万华镜 -神明所创造的少女们-",
+          "releaseYear": 2015,
+          "developer": "ωstar",
+          "vndbId": "v14365"
+        },
+        {
+          "title": "乙女理論とその後の周辺 -Belle Epoque-",
+          "latinTitle": "Otome Riron to Sono go no Shuuhen -Belle Epoque-",
+          "chineseTitle": "少女理论及其之后的周边 -美好年代篇-",
+          "releaseYear": 2016,
+          "developer": "Navel",
+          "vndbId": "v18130"
+        },
+        {
+          "title": "月に寄りそう乙女の作法2.1 E×S×PAR!!",
+          "latinTitle": "Tsuki ni Yorisou Otome no Sahou 2.1 ExSxPAR!!",
+          "chineseTitle": "近月少女的礼仪2.1",
+          "releaseYear": 2017,
+          "developer": "Navel",
+          "vndbId": "v20623"
+        },
+        {
+          "title": "はにデビ！ Honey & Devil",
+          "latinTitle": "Hanidebi! Honey & Devil",
+          "chineseTitle": null,
+          "releaseYear": 2017,
+          "developer": "Eufonie",
+          "vndbId": "v20470"
+        },
+        {
+          "title": "美少女万華鏡 -罪と罰の少女-",
+          "latinTitle": "Bishoujo Mangekyou -Tsumi to Batsu no Shoujo-",
+          "chineseTitle": "美少女万华镜 -罪与罚的少女-",
+          "releaseYear": 2017,
+          "developer": "ωstar",
+          "vndbId": "v19182"
+        },
+        {
+          "title": "月に寄りそう乙女の作法2.2 A×L+SA!!",
+          "latinTitle": "Tsuki ni Yorisou Otome no Sahou 2.2 AxL+SA!!",
+          "chineseTitle": "近月少女的礼仪2.2",
+          "releaseYear": 2017,
+          "developer": "Navel",
+          "vndbId": "v21501"
+        },
+        {
+          "title": "美少女万華鏡 -理と迷宮の少女-",
+          "latinTitle": "Bishoujo Mangekyou -Kotowari to Meikyuu no Shoujo-",
+          "chineseTitle": "美少女万华镜 -理与迷宫的少女-",
+          "releaseYear": 2020,
+          "developer": "ωstar",
+          "vndbId": "v27057"
+        },
+        {
+          "title": "ハッピーライヴ ショウアップ！",
+          "latinTitle": "Happy Live, Show Up!",
+          "chineseTitle": null,
+          "releaseYear": 2021,
+          "developer": "FAVORITE",
+          "vndbId": "r79470"
+        },
+        {
+          "title": "美少女万華鏡異聞 雪おんな",
+          "latinTitle": "Bishoujo Mangekyou Ibun - Yuki Onna",
+          "chineseTitle": "美少女万华镜异闻 雪女",
+          "releaseYear": 2024,
+          "developer": "ωstar",
+          "vndbId": "v44184"
+        }
+      ]
+    }
+  }
+}
