@@ -1,6 +1,6 @@
 # Tyranor-Next-Tested-Works
 
-[Tyranor Next](https://github.com/SIRENA-Core/Tyranor-Next) 引擎页的名单：已测试游戏、哪些引擎都支持，以及还没接入的引擎。App 直接读取 `main` 分支的 [`tested-works.json`](tested-works.json)，合并到 `main` 后一般几分钟内生效，不需要更新 App。
+[Tyranor Next](https://github.com/SIRENA-Core/Tyranor-Next) 引擎页「已测试游戏」的名单。App 直接读取 `main` 分支的 [`tested-works.json`](tested-works.json)，合并到 `main` 后一般几分钟内生效，不需要更新 App。
 
 列入名单只表示在 Android 上实测过，不表示能完整通关。
 
@@ -34,50 +34,34 @@
 
 删游戏时直接删掉那一条。某个引擎的游戏全删了，就把整段引擎一起删掉。
 
-## 改引擎
+## 新增引擎
 
-`engines` 的键是引擎编号，每个引擎可以写这些字段，都可以不写：
+TYN 新版接入引擎后，在 `engines` 里加一段，键用 TYN 里 `EngineType` 的名字，同时把它加进 `scripts/validate.py` 的 `ENGINES`。还没更新、不认识这个引擎的旧版 TYN 会直接跳过它，引擎页不会多出条目。
 
-| 字段 | 说明 |
-| --- | --- |
-| `works`、`source` | 实测作品和出处 |
-| `fullySupported` | 写 `true` 表示作品都支持：App 不再显示「已测试游戏」，VNDB 作品列表下注明「都支持」。`works` 可以留着，改回 `false` 就恢复。`EASYRPG`、`GODOT3`、`GODOT4`、`NINTENDO_SWITCH`、`PSP`、`RPGMAKER`、`RPG_MV`、`RUFFLE`、`TYRANO`、`WEB_OTHER` 没有自带 VNDB 作品列表，要同时写 `vndbListUrl` |
-| `vndbListUrl` | VNDB 作品列表的地址。已接入的引擎不写就用 App 自带的 |
-| `name`、`category` | 只对新引擎有用，见下文 |
+## 引擎换了支持方式
 
-例如 CatSystem2 改为都支持：
+旧版 TYN 已经有这个引擎的条目，但这些游戏要新版才能玩时，写上 `minAppVersion`。比如 CatSystem2 从 1.90 开始内置支持：
 
 ```json
 "CATSYSTEM2": {
-  "fullySupported": true
+  "minAppVersion": "1.90",
+  "source": "...",
+  "works": [ ... ]
 }
 ```
 
-这份名单对所有版本的 App 生效，旧版 App 也会显示「都支持」。
+- 1.90 及以上：显示「已测试游戏」。
+- 低于 1.90：不显示「已测试游戏」。
 
-已接入的引擎编号：
+VNDB 作品列表是 TYN 自带的，不受影响，新旧版本长按都能打开。
+
+不写 `minAppVersion` 就对所有版本显示。
+
+## 引擎编号
 
 `AGE`、`AI5WIN`、`ARTEMIS`、`AVG32`、`CATSYSTEM2`、`CMVS`、`EASYRPG`、`ETHORNELL`（BGI）、`FVP`、`GODOT3`、`GODOT4`、`IMPACTO`（MAGES.）、`KIRIKIRI`、`MAJIRO`、`MINORI`、`N2SYSTEM`、`NINTENDO_SWITCH`、`ONS`、`PSP`、`QLIE`、`REALLIVE`、`RENPY`、`RPGMAKER`、`RPG_MV`（MV/MZ）、`RUFFLE`、`SHIINARIO`、`SIGLUS`、`SOFTPAL`、`SYSTEMNNN`、`TYRANO`、`UK2`、`WEB_OTHER`（WebOther/VN）、`XSYS35`、`XSYS4`、`YURIS`
 
-## 新增引擎
-
-用一个新编号，写上 `name` 和 `vndbListUrl`，App 不升级也会在引擎页显示它：
-
-```json
-"NEW_ENGINE": {
-  "name": "New Engine",
-  "category": "GAL",
-  "vndbListUrl": "https://vndb.org/r?f=fwNewEngine-"
-}
-```
-
-- `category` 是引擎页的分类：`GAL`（视觉小说，默认）、`RPGM`、`CONSOLE`（主机）、`WEB`（网页）。
-- `vndbListUrl` 在 [VNDB 引擎列表](https://vndb.org/r/engines) 点开对应引擎后，从地址栏复制。
-- 有实测作品时再加 `source` 和 `works`。
-
-这样只是把引擎列出来，App 会注明当前版本还不支持运行。扫描和启动游戏仍然要等 App 接入后发版。接入时 `EngineType` 的名字要和这里的编号一致，新版 App 会自动把它当成已接入的引擎；`name` 和 `vndbListUrl` 要留着给旧版 App 用。
-
-App 会忽略格式不对的引擎和条目，其余内容照常显示。
+App 会忽略不认识的引擎和格式不对的条目，其余条目照常显示。
 
 ## 检查
 

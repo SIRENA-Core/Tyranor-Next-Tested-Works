@@ -5,26 +5,15 @@ import re
 import sys
 from pathlib import Path
 
-# Tyranor Next 已接入的引擎。其他编号当作新引擎，需要写 name 和 vndbListUrl。
+# TYN 的引擎编号（EngineType 的名字）。TYN 接入新引擎时在这里加上。
 ENGINES = {
     "AGE", "AI5WIN", "ARTEMIS", "AVG32", "CATSYSTEM2", "CMVS", "EASYRPG", "ETHORNELL", "FVP", "GODOT3", "GODOT4",
     "IMPACTO", "KIRIKIRI", "MAJIRO", "MINORI", "N2SYSTEM", "NINTENDO_SWITCH", "ONS", "PSP", "QLIE", "REALLIVE",
     "RENPY", "RPGMAKER", "RPG_MV", "RUFFLE", "SHIINARIO", "SIGLUS", "SOFTPAL", "SYSTEMNNN", "TYRANO", "UK2",
     "WEB_OTHER", "XSYS35", "XSYS4", "YURIS",
 }
-# App 自带 VNDB 作品列表的只有视觉小说引擎，这些引擎没有。
-NO_VNDB_LIST = {
-    "EASYRPG", "GODOT3", "GODOT4", "NINTENDO_SWITCH", "PSP", "RPGMAKER", "RPG_MV", "RUFFLE", "TYRANO", "WEB_OTHER",
-}
-# App 内部编号，引擎页上没有单独的条目，写了也不会显示。
-HIDDEN = {
-    "RPG_MZ": "请写在 RPG_MV 里", "VN": "请写在 WEB_OTHER 里",
-    "PC": "App 不显示它", "ANDROID_APP": "App 不显示它", "RUNTIME_MODULE": "App 不显示它", "UNKNOWN": "App 不显示它",
-}
-ENGINE_FIELDS = {"name", "category", "vndbListUrl", "fullySupported", "source", "works"}
-CATEGORIES = ("GAL", "RPGM", "CONSOLE", "WEB")
-ENGINE_ID = re.compile(r"[A-Z][A-Z0-9_]{1,31}")
-VNDB_LIST = re.compile(r"https://vndb\.org/r\?f=[A-Za-z0-9_-]{2,200}")
+ENGINE_FIELDS = {"minAppVersion", "source", "works"}
+APP_VERSION = re.compile(r"[0-9]+(\.[0-9]+){1,2}")
 FIELDS = ("title", "latinTitle", "chineseTitle", "releaseYear", "developer", "vndbId")
 NULLABLE = {"chineseTitle", "developer"}
 SOURCE = re.compile(r"https://github\.com/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/\S+")
@@ -57,39 +46,6 @@ def check_work(work, where):
     return errors
 
 
-def check_engine(engine, record):
-    """检查引擎本身的字段；作品在 check 里逐条检查。"""
-    errors = []
-    unknown = sorted(set(record) - ENGINE_FIELDS)
-    if unknown:
-        errors.append(f"{engine}：不认识的字段 {', '.join(unknown)}")
-    if not ENGINE_ID.fullmatch(engine):
-        errors.append(f"{engine}：引擎编号只能用大写字母、数字和下划线，以字母开头")
-    if engine in HIDDEN:
-        errors.append(f"{engine}：不能用这个编号，{HIDDEN[engine]}")
-    elif engine not in ENGINES and ("name" not in record or "vndbListUrl" not in record):
-        errors.append(f"{engine}：不在已接入的引擎里。新引擎要写 name 和 vndbListUrl，否则请检查编号是否写错")
-    name = record.get("name", "-")
-    if not isinstance(name, str) or not name.strip() or name != name.strip():
-        errors.append(f"{engine}：name 应为非空文字，首尾不能有空格")
-    if record.get("category", "GAL") not in CATEGORIES:
-        errors.append(f"{engine}：category 只能是 {'、'.join(CATEGORIES)}")
-    if "vndbListUrl" in record and not VNDB_LIST.fullmatch(str(record["vndbListUrl"])):
-        errors.append(f"{engine}：vndbListUrl 应为 https://vndb.org/r?f= 开头的发行列表链接")
-    if not isinstance(record.get("fullySupported", False), bool):
-        errors.append(f"{engine}：fullySupported 只能是 true 或 false")
-    if record.get("fullySupported") is True and engine in NO_VNDB_LIST and "vndbListUrl" not in record:
-        errors.append(f"{engine}：App 没有自带它的 VNDB 作品列表，写 fullySupported 时要同时写 vndbListUrl")
-    works = record.get("works", [])
-    if not isinstance(works, list) or ("works" in record and not works):
-        errors.append(f"{engine}：works 应为非空列表，没有实测游戏就不写")
-    if works and not SOURCE.fullmatch(str(record.get("source"))):
-        errors.append(f"{engine}：有 works 时，source 应为固定到提交号的 GitHub 文件链接")
-    if engine in ENGINES and not works and "vndbListUrl" not in record and record.get("fullySupported") is not True:
-        errors.append(f"{engine}：没有任何有效内容，请删掉整段")
-    return errors
-
-
 def check(data):
     if not isinstance(data, dict) or type(data.get("schemaVersion")) is not int or data["schemaVersion"] != 1:
         return ["schemaVersion 必须是 1"]
@@ -98,18 +54,23 @@ def check(data):
         return ["engines 不能为空"]
     errors = []
     seen = {}
-    names = {}
     for engine, record in engines.items():
+        if engine not in ENGINES:
+            errors.append(f"{engine}：不认识的引擎编号。新引擎请先加进 scripts/validate.py 的 ENGINES")
         if not isinstance(record, dict):
             errors.append(f"{engine}：应为对象")
             continue
-        errors += check_engine(engine, record)
-        name = str(record.get("name", engine)).casefold()
-        if name in names:
-            errors.append(f"{engine}：name 与 {names[name]} 重复")
-        names.setdefault(name, engine)
-        works = record.get("works", [])
-        if not isinstance(works, list):
+        unknown = sorted(set(record) - ENGINE_FIELDS)
+        if unknown:
+            errors.append(f"{engine}：不认识的字段 {', '.join(unknown)}")
+        version = record.get("minAppVersion", "0.0")
+        if not isinstance(version, str) or not APP_VERSION.fullmatch(version):
+            errors.append(f"{engine}：minAppVersion 应为加引号的版本号，如 \"1.90\"")
+        if not SOURCE.fullmatch(str(record.get("source"))):
+            errors.append(f"{engine}：source 应为固定到提交号的 GitHub 文件链接")
+        works = record.get("works")
+        if not isinstance(works, list) or not works:
+            errors.append(f"{engine}：works 不能为空，没有实测游戏的引擎不用写")
             continue
         for index, work in enumerate(works, 1):
             title = work.get("title") if isinstance(work, dict) else None
@@ -138,7 +99,7 @@ def main():
     if errors:
         print("\n".join(errors))
         return 1
-    print(f"通过：{len(data['engines'])} 个引擎，{sum(len(r.get('works', [])) for r in data['engines'].values())} 部作品")
+    print(f"通过：{len(data['engines'])} 个引擎，{sum(len(r['works']) for r in data['engines'].values())} 部作品")
     return 0
 
 
