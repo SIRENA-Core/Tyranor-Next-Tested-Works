@@ -84,8 +84,1240 @@
       ]
     },
     "SHIINARIO": {
-      "source": "https://github.com/SIRENA-Core/Tyranor-Next-ShiinaRio/blob/c74ce27e553a1f7e41766a579ceb9fce0bf8577b/README.md",
+      "source": "https://github.com/kagaminehaku/OpenShiina/blob/b22c4f34634f555a68633c76bee3c679b3382a02/docs/compatibility.md",
       "works": [
+        {
+          "title": "八月のノスタルジア ～the summer with you～",
+          "latinTitle": "Hachigatsu no Nostalgia ~The Summer with You~",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "BeF",
+          "vndbId": "v3419"
+        },
+        {
+          "title": "カレンダーガール",
+          "latinTitle": "Calendar Girl",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Foster",
+          "vndbId": "v6978"
+        },
+        {
+          "title": "花の記憶 わん・つう・すり～",
+          "latinTitle": "Hana no Kioku One Two Three",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Foster",
+          "vndbId": "r19761"
+        },
+        {
+          "title": "Baby, BE -Bedside Emotion-",
+          "latinTitle": "Baby, BE -Bedside Emotion-",
+          "chineseTitle": null,
+          "releaseYear": 2001,
+          "developer": "BeF",
+          "vndbId": "v1942"
+        },
+        {
+          "title": "叶わぬ恋の物語",
+          "latinTitle": "Kanawanu Koi no Monogatari",
+          "chineseTitle": null,
+          "releaseYear": 2001,
+          "developer": "Foster",
+          "vndbId": "v20212"
+        },
+        {
+          "title": "いつか、どこかで ～あの雨音の記憶～",
+          "latinTitle": "Itsuka, Dokoka de ~Ano Amaoto no Kioku~",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "BeF",
+          "vndbId": "v3214"
+        },
+        {
+          "title": "シ・カ・エ・シ",
+          "latinTitle": "Shi-Ka-E-Shi",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "Foster",
+          "vndbId": "v5574"
+        },
+        {
+          "title": "花の記憶 第7章",
+          "latinTitle": "Hana no Kioku Dai 7 Shou",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "Foster",
+          "vndbId": "v8713"
+        },
+        {
+          "title": "魔法のしっぽな 第一話",
+          "latinTitle": "Mahou no Shippo na Dai Ichi wa",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "Sith",
+          "vndbId": "v14674"
+        },
+        {
+          "title": "EDEN IV",
+          "latinTitle": "EDEN IV",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Forester",
+          "vndbId": "v4601"
+        },
+        {
+          "title": "EDEN V",
+          "latinTitle": "EDEN V",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "FORST",
+          "vndbId": "v4604"
+        },
+        {
+          "title": "STAGE",
+          "latinTitle": "STAGE",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Foster",
+          "vndbId": "v7271"
+        },
+        {
+          "title": "魔法のしっぽな 第三話",
+          "latinTitle": "Mahou no Shippo na Dai San wa",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Sith",
+          "vndbId": "v14673"
+        },
+        {
+          "title": "花の記憶 よん・ごー・ろく",
+          "latinTitle": "Hana no Kioku Yon Go Roku",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Foster",
+          "vndbId": "r19762"
+        },
+        {
+          "title": "EDEN FINAL",
+          "latinTitle": "EDEN FINAL",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "FORST",
+          "vndbId": "v2288"
+        },
+        {
+          "title": "人妻女教師・麗香～乳辱の雌奴隷～",
+          "latinTitle": "Hitozuma Onna Kyoushi Reika ~Nyuujoku no Mesu Dorei~",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Guilty",
+          "vndbId": "v3719"
+        },
+        {
+          "title": "てこいれぷりんせす！～僕が見えない君のため～",
+          "latinTitle": "Tekoire Princess! ~Boku ga Mienai Kimi no Tame~",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "propeller",
+          "vndbId": "v4054"
+        },
+        {
+          "title": "家庭内調教",
+          "latinTitle": "Kateinai Choukyou",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Guilty",
+          "vndbId": "v4330"
+        },
+        {
+          "title": "です☆めた",
+          "latinTitle": "Death☆Meta",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Sincere",
+          "vndbId": "v5707"
+        },
+        {
+          "title": "VANQUISH",
+          "latinTitle": "VANQUISH",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "FORST",
+          "vndbId": "v7459"
+        },
+        {
+          "title": "CHAIN TRAP～復讐の淫罠～",
+          "latinTitle": "Chain Trap ~Fukushuu no In-wana~",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Over",
+          "vndbId": "v9632"
+        },
+        {
+          "title": "あやかしびと",
+          "latinTitle": "Ayakashibito",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "propeller",
+          "vndbId": "v646"
+        },
+        {
+          "title": "CLEAVAGE",
+          "latinTitle": "CLEAVAGE",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Empress",
+          "vndbId": "v931"
+        },
+        {
+          "title": "ONE☆BOKU Faraway so close！～お姉ちゃんとボク～",
+          "latinTitle": "One ☆ Boku - Faraway so close! ~Onee-chan to Boku~",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "LUCHA!",
+          "vndbId": "v2067"
+        },
+        {
+          "title": "義母と叔母～そして友人の母～",
+          "latinTitle": "Gibo to Oba ~Soshite Yuujin no Haha~",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Guilty",
+          "vndbId": "v2498"
+        },
+        {
+          "title": "人妻OL-恥辱の業務命令-",
+          "latinTitle": "Hitozuma OL -Chijoku no Gyoumu Meirei-",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Guilty+",
+          "vndbId": "v2911"
+        },
+        {
+          "title": "ぷり・プリ～PRINCE×PRINCE～",
+          "latinTitle": "Puri-Puri ~PRINCE×PRINCE~",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Amanatto",
+          "vndbId": "v3558"
+        },
+        {
+          "title": "青の獣愛",
+          "latinTitle": "Ao no Juuai",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "GuiltyN",
+          "vndbId": "v4048"
+        },
+        {
+          "title": "輪罠 ～白濁まみれの放課後～",
+          "latinTitle": "Wana ~Hakudaku Mamire no Houkago~",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Guilty",
+          "vndbId": "v6680"
+        },
+        {
+          "title": "蠅声の王",
+          "latinTitle": "Sabae no Ou",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "Lost Script",
+          "vndbId": "v607"
+        },
+        {
+          "title": "乙女的恋革命★ラブレボ!!",
+          "latinTitle": "Otometeki Koi Kakumei★Love Revo!!",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "HuneX",
+          "vndbId": "v3549"
+        },
+        {
+          "title": "乙女蹂躙遊戯 ～Maiden Infringement Play～",
+          "latinTitle": "Otome Juurin Yuugi ~Maiden Infringement Play~",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "Guilty",
+          "vndbId": "v4352"
+        },
+        {
+          "title": "親戚の小母さん～離れの熟女、本家の後妻～",
+          "latinTitle": "Shinseki no Oba-san ~Hanare no Netsujo, Honke no Gosai~",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "Guilty+",
+          "vndbId": "v4399"
+        },
+        {
+          "title": "CCホスピタル",
+          "latinTitle": "CC Hospital",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "Spirit Speak",
+          "vndbId": "v5300"
+        },
+        {
+          "title": "代々木人妻専門学院～乳妻たちのアンニュイ～",
+          "latinTitle": "Yoyogi Hitozuma Senmon Gakuin ~Nyuuzuma-tachi no Ennui~",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "LUCHA!",
+          "vndbId": "v5585"
+        },
+        {
+          "title": "クラスメイトのお母さん -Immoral Teacher-",
+          "latinTitle": "Classmate no Okaa-san -Immoral Teacher-",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "Guilty+",
+          "vndbId": "v5862"
+        },
+        {
+          "title": "おもちゃの先生 那波みどり",
+          "latinTitle": "Omocha no Sensei Nawa Midori",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "FORST",
+          "vndbId": "v6632"
+        },
+        {
+          "title": "ドラクリウス",
+          "latinTitle": "Draculius",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Meromero Cute",
+          "vndbId": "v453"
+        },
+        {
+          "title": "ツイ☆てる",
+          "latinTitle": "Tsui ☆ Teru",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "C:drive.",
+          "vndbId": "v454"
+        },
+        {
+          "title": "長靴をはいたデコ",
+          "latinTitle": "Nagagutsu o Haita Deco",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Lost Script",
+          "vndbId": "v606"
+        },
+        {
+          "title": "つくとり",
+          "latinTitle": "Tsukutori",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "rúf",
+          "vndbId": "v637"
+        },
+        {
+          "title": "ヘルタースケルター～白濁の村～",
+          "latinTitle": "Helter Skelter ~Hakudaku no Mura~",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Guilty",
+          "vndbId": "v2784"
+        },
+        {
+          "title": "シス☆ぽん～孕ませ♪ご馳走さまっ！～",
+          "latinTitle": "Sis☆Pon ~Haramase♪ Gochisou-sama!~",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Sumomo",
+          "vndbId": "v2858"
+        },
+        {
+          "title": "放課後の保健医～姉・汁辱～",
+          "latinTitle": "Houkago no Hoken'i ~Ane Juujoku~",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Guilty+",
+          "vndbId": "v3043"
+        },
+        {
+          "title": "熟母喰い ～元グラドルのお母さん～",
+          "latinTitle": "Jukubo Gui ~Moto Gradol no Okaa-san~",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Guilty+",
+          "vndbId": "v3358"
+        },
+        {
+          "title": "テンタクル☆バスターズ 対未確認生命体交渉係り",
+          "latinTitle": "Tentacle☆Busters: Tai Mikakunin Seimeitai Koushou Gakari",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Mischievous",
+          "vndbId": "v3795"
+        },
+        {
+          "title": "乙女恥曝遊戯～Disgrace Return Play～",
+          "latinTitle": "Otome Chibaku Yuugi ~Disgrace Return Play~",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Guilty",
+          "vndbId": "v4154"
+        },
+        {
+          "title": "牝トロ痴漢線 ～快楽嬢射案内～",
+          "latinTitle": "Metro Chikansen ~Kairaku Jousha Annai~",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Goku-Fero",
+          "vndbId": "v5266"
+        },
+        {
+          "title": "学園ペッツ ～放課後の飼育舎～",
+          "latinTitle": "Gakuen Pets ~Houkago no Shiikusha~",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Goku-Fero",
+          "vndbId": "v5267"
+        },
+        {
+          "title": "館熟女 ～The immoral residence～",
+          "latinTitle": "Yakata Jukujo ~The Immoral Residence~",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Guilty",
+          "vndbId": "v6109"
+        },
+        {
+          "title": "ステルラエクエス～贖罪の姫騎士～",
+          "latinTitle": "Stellula Eques ~Shokuzai no Himekishi~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "C:drive.",
+          "vndbId": "v455"
+        },
+        {
+          "title": "残暑お見舞い申し上げます。～君と過ごしたあの日と今と～",
+          "latinTitle": "Zansho Omimai Moushiagemasu. ~Kimi to Sugoshita Ano Hi to Ima to~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Meromero Cute",
+          "vndbId": "v625"
+        },
+        {
+          "title": "どこでもすきしていつでもすきして",
+          "latinTitle": "Dokodemo Sukishite Itsudemo Sukishite",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "C:drive.",
+          "vndbId": "v780"
+        },
+        {
+          "title": "Engage Links",
+          "latinTitle": "Engage Links",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "ALcot",
+          "vndbId": "v1090"
+        },
+        {
+          "title": "ちゅうちゅうナース",
+          "latinTitle": "Chuuchuu Nurse",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Yuukari Soft",
+          "vndbId": "v1144"
+        },
+        {
+          "title": "強妹×弱妹",
+          "latinTitle": "Tsuyoimo x Yowaimo",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Mischievous",
+          "vndbId": "v2185"
+        },
+        {
+          "title": "学園ペッツ2 ～プールサイドの飼育活動～",
+          "latinTitle": "Gakuen Pets 2 ~Pool Side no Shiiku Katsudou~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Goku-Fero",
+          "vndbId": "v2462"
+        },
+        {
+          "title": "人妻喰い～万引きGメン恥辱日記～",
+          "latinTitle": "Hitozuma Gui ~Manbiki G-man Chijoku Nikki~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Guilty",
+          "vndbId": "v2897"
+        },
+        {
+          "title": "横恋母～Immoral Mother～",
+          "latinTitle": "Yokorenbo ~Immoral Mother~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Guilty+",
+          "vndbId": "v2970"
+        },
+        {
+          "title": "鬼畜中出し水泳部～キャプテン氷川美玲・汁辱～",
+          "latinTitle": "Kichiku Nakadashi Suieibu ~Captain Hikawa Mirei Juujoku~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Guilty+",
+          "vndbId": "v3968"
+        },
+        {
+          "title": "輪罠II～Gang Rape～",
+          "latinTitle": "Wana II ~Gang Rape~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Guilty",
+          "vndbId": "v4371"
+        },
+        {
+          "title": "満淫痴女電車2～姉とふたごと人妻と～",
+          "latinTitle": "Man'in Chijo Densha 2 ~Ane to Futago to Hitozuma to~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Erotica Peach",
+          "vndbId": "v5511"
+        },
+        {
+          "title": "痴漢電車男2 ～伝説へのライナー～",
+          "latinTitle": "Chikan Densha Otoko 2 ~Densetsu e no Liner~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Guilty+",
+          "vndbId": "v5861"
+        },
+        {
+          "title": "新妻と誘拐犯 ～寝取り孕ませ計画～",
+          "latinTitle": "Niizuma to Yuukaihan ~Netori Haramase Keikaku~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Guilty+",
+          "vndbId": "v6456"
+        },
+        {
+          "title": "みここ",
+          "latinTitle": "Mikoko",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Citoron Soft",
+          "vndbId": "v1363"
+        },
+        {
+          "title": "花と乙女に祝福を",
+          "latinTitle": "Hana to Otome ni Shukufuku o",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "ensemble",
+          "vndbId": "v1545"
+        },
+        {
+          "title": "ステルラ エクエス コーデックス～黄昏の姫騎士～",
+          "latinTitle": "Stellula Eques Codex ~Tasogare no Himekishi~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "C:drive.",
+          "vndbId": "v1651"
+        },
+        {
+          "title": "職員室",
+          "latinTitle": "Shokuinshitsu",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Yume Makura",
+          "vndbId": "v1696"
+        },
+        {
+          "title": "痴漢サークル～快感ラッシュアワー・接触篇～",
+          "latinTitle": "Chikan Circle ~Kaikan Rush Hour Sesshoku Hen~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Guilty+",
+          "vndbId": "v1703"
+        },
+        {
+          "title": "くる～ず☆クルーズ～少女の10年とちいさな約束～",
+          "latinTitle": "Cruise☆Cruise ~Shoujo no 10nen to Chiisana Yakusoku~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Abelia",
+          "vndbId": "v1780"
+        },
+        {
+          "title": "痴漢電車男外伝～伝説へのチェイサー～",
+          "latinTitle": "Chikan Densha Otoko Gaiden ~Densetsu e no Chaser~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Guilty+",
+          "vndbId": "v1997"
+        },
+        {
+          "title": "痴漢サークル2～猥褻エクスプレス・発動篇～",
+          "latinTitle": "Chikan Circle 2 ~Waisetsu Express Hatsudou Hen~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Guilty+",
+          "vndbId": "v2102"
+        },
+        {
+          "title": "みみをすませば",
+          "latinTitle": "Mimi o Sumaseba",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Shakunage",
+          "vndbId": "v2208"
+        },
+        {
+          "title": "おねだりオナペット",
+          "latinTitle": "Onedari Onapet",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "TranceSoft",
+          "vndbId": "v2213"
+        },
+        {
+          "title": "同僚の奥さん～ネトリ妻、ネトラレ妻～",
+          "latinTitle": "Douryou no Oku-san ~Netori Tsuma, Netorare Tsuma~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Guilty+",
+          "vndbId": "v2280"
+        },
+        {
+          "title": "痴漢サークル3～恥辱のダイヤグラム・完結篇～",
+          "latinTitle": "Chikan Circle 3 ~Chijoku no Diagram Kanketsu Hen~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Guilty+",
+          "vndbId": "v2424"
+        },
+        {
+          "title": "学園ペッツ3～精液まみれの図書館～",
+          "latinTitle": "Gakuen Pets 3 ~Seieki Mamire no Toshokan~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Goku-Fero",
+          "vndbId": "v2564"
+        },
+        {
+          "title": "RIN×SEN～白濁女教師と野郎ども～",
+          "latinTitle": "Rin x Sen ~Hakudaku Onna Kyoushi to Yaroudomo~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Guilty+",
+          "vndbId": "v2611"
+        },
+        {
+          "title": "魔法少女の大切なこと。",
+          "latinTitle": "Mahou Shoujo no Taisetsu na Koto.",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Meromero Cute",
+          "vndbId": "v2616"
+        },
+        {
+          "title": "妹スマイル",
+          "latinTitle": "Imouto Smile",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Citoron Soft",
+          "vndbId": "v2847"
+        },
+        {
+          "title": "サディスティックりとる",
+          "latinTitle": "Sadistic Little",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Tangerine",
+          "vndbId": "v2850"
+        },
+        {
+          "title": "Last Waltz～白濁まみれの夏合宿～",
+          "latinTitle": "Last Waltz ~Hakudaku Mamire no Natsu Gasshuku~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Guilty",
+          "vndbId": "v2864"
+        },
+        {
+          "title": "にわか姉",
+          "latinTitle": "Niwaka Ane",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Tangerine",
+          "vndbId": "v3005"
+        },
+        {
+          "title": "アイドル公開恥辱SEX",
+          "latinTitle": "Idol Koukai Chijoku Sex",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Goku-Fero",
+          "vndbId": "v3063"
+        },
+        {
+          "title": "なかだしトリロジー",
+          "latinTitle": "Nakadashi Trilogy",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Chain-Reaction",
+          "vndbId": "r5241"
+        },
+        {
+          "title": "隷属 REIZOKU～巨乳姉妹調教授業～",
+          "latinTitle": "Reizoku ~Kyonyuu Shimai Choukyou Jugyou~",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Trans",
+          "vndbId": "r13972"
+        },
+        {
+          "title": "ぴゅあらっ！",
+          "latinTitle": "Pure Love!",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Shakunage",
+          "vndbId": "v2930"
+        },
+        {
+          "title": "花と乙女に祝福を ロイヤルブーケ",
+          "latinTitle": "Hana to Otome ni Shukufuku o -Royal Bouquet-",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "ensemble",
+          "vndbId": "v3110"
+        },
+        {
+          "title": "催眠生活～校則だから仕方ない！？～",
+          "latinTitle": "Saimin Seikatsu ~Kousoku Dakara Shikatanai!?~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "C:drive.",
+          "vndbId": "v3370"
+        },
+        {
+          "title": "よう∽ガク～妖学園の未来は会長次第!?～",
+          "latinTitle": "You∞Gaku ~You Gakuen no Mirai wa Kaichou Shidai!?~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Powerful Soft",
+          "vndbId": "v3810"
+        },
+        {
+          "title": "馴染みのオバちゃん～バツイチ熟女と淫乱未亡人～",
+          "latinTitle": "Najimi no Oba-chan ~Batsuichi Jukujo to Inran Miboujin~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Guilty+",
+          "vndbId": "v3815"
+        },
+        {
+          "title": "Vestige―刃に残るは君の面影―",
+          "latinTitle": "Vestige -Yaiba ni Nokoru wa Kimi no Omokage-",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "ALcot Honey Comb",
+          "vndbId": "v3822"
+        },
+        {
+          "title": "おしかけ！アントルメ",
+          "latinTitle": "Oshikake! Entremets",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Kamille",
+          "vndbId": "v3824"
+        },
+        {
+          "title": "団地ワイフ～人妻ヌードモデルの献身～",
+          "latinTitle": "Danchi Wife ~Hitozuma Nude Model no Kenshin~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Guilty+",
+          "vndbId": "v3917"
+        },
+        {
+          "title": "夢みるエゴイスト",
+          "latinTitle": "Yume Miru Egoist",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Momoiro Gekijou",
+          "vndbId": "v4045"
+        },
+        {
+          "title": "きゃん☆フェス！～いたずら魔女とナイショの学園祭～",
+          "latinTitle": "Can☆Fes! ~Itazura Majo to Naisho no Gakuensai~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Pumpkin Soft",
+          "vndbId": "v4143"
+        },
+        {
+          "title": "天気姉",
+          "latinTitle": "Tenki Ane",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Momoiro Gekijou",
+          "vndbId": "v4543"
+        },
+        {
+          "title": "Ran→Sem～白濁デルモ妻のミイラ捕り～",
+          "latinTitle": "Ran→Sem ~Hakudaku Delmo Tsuma no Miira Tori~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Guilty+",
+          "vndbId": "v4645"
+        },
+        {
+          "title": "恋愛催眠～ツンな彼女がデレる催眠～",
+          "latinTitle": "Ren'ai Saimin ~Tsun na Kanojo ga dereru Saimin~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "C:drive.",
+          "vndbId": "v5108"
+        },
+        {
+          "title": "凌魔伝～放課後の楽園～",
+          "latinTitle": "Ryoumaden ~Houkago no Rakuen~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Tangerine",
+          "vndbId": "v5325"
+        },
+        {
+          "title": "セイント～あぁ主よ、教え子達に堕とされた私をお許し下さい～",
+          "latinTitle": "Saint ~Aa Shu yo, Oshiego-tachi ni Otosareta Watashi o Oyurushi Kudasai~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Tangerine",
+          "vndbId": "v5773"
+        },
+        {
+          "title": "俺妹プラス",
+          "latinTitle": "Oreimo Plus",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Grand Cross",
+          "vndbId": "v6035"
+        },
+        {
+          "title": "癒しん母 The Motion ～世界で一番好きなひと～ ダウンロード版",
+          "latinTitle": "Iyashinbo The Motion ~Sekai de Ichiban Suki na Hito~ Download Edition",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Guilty+",
+          "vndbId": "r6772"
+        },
+        {
+          "title": "アズプラス",
+          "latinTitle": "Azu Plus",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Grand Cross",
+          "vndbId": "v7579"
+        },
+        {
+          "title": "えろおん!",
+          "latinTitle": "Ero-On!",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Grand Cross",
+          "vndbId": "v11473"
+        },
+        {
+          "title": "黙って私のムコになれ！",
+          "latinTitle": "Damatte Watashi no Muko ni Nare!",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "ensemble",
+          "vndbId": "v5289"
+        },
+        {
+          "title": "BLOODY†RONDO",
+          "latinTitle": "BLOODY†RONDO",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "3rdEye",
+          "vndbId": "v5349"
+        },
+        {
+          "title": "種憑け村～白濁神、念仏講ノ儀～",
+          "latinTitle": "Tanetsuke Mura ~Hakudakugami, Nenbutsu Kou no Gi~",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Guilty",
+          "vndbId": "v6353"
+        },
+        {
+          "title": "先生っ！ シてあげる",
+          "latinTitle": "Sensei! Shite Ageru",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Tangerine",
+          "vndbId": "v6444"
+        },
+        {
+          "title": "おねガン！",
+          "latinTitle": "Onegan!",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Studio 5 Cylinder",
+          "vndbId": "v6585"
+        },
+        {
+          "title": "アネイロ",
+          "latinTitle": "Aneiro",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "ALcot Honey Comb",
+          "vndbId": "v6590"
+        },
+        {
+          "title": "どうして抱いてくれないのっ!?～女の子だってヤりたいの！～",
+          "latinTitle": "Doushite Daite Kurenai no!? ~Onna no Ko Datte Yaritai no!~",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "chococo",
+          "vndbId": "v6991"
+        },
+        {
+          "title": "ほむ☆プラス",
+          "latinTitle": "Homu☆Plus",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Grand Cross",
+          "vndbId": "v8019"
+        },
+        {
+          "title": "処女ママ",
+          "latinTitle": "Shojo Mama",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Tangerine",
+          "vndbId": "v8077"
+        },
+        {
+          "title": "ゆるプラス",
+          "latinTitle": "Yuru Plus",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Grand Cross",
+          "vndbId": "v10125"
+        },
+        {
+          "title": "星奈プラス",
+          "latinTitle": "Sena Plus",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Grand Cross",
+          "vndbId": "v10126"
+        },
+        {
+          "title": "学食のおばさん The Motion～母さんの汁の味～",
+          "latinTitle": "Gakushoku no Oba-san The Motion ~Kaa-san no Shiru no Aji~ - Package Edition",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Guilty+",
+          "vndbId": "r12508"
+        },
+        {
+          "title": "死神のテスタメント ～menuet of epistula～",
+          "latinTitle": "Shinigami no Testament ~Menuet of Epistula~",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "3rdEye",
+          "vndbId": "v7650"
+        },
+        {
+          "title": "ぷちぷちアイドル候補生 ～早くシてよ！マネージャーでしょ～",
+          "latinTitle": "Puchipuchi Idol Kouhosei ~Hayaku Shite yo! Manager Desho~",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Tangerine",
+          "vndbId": "v9973"
+        },
+        {
+          "title": "貧は僕らの福の神～貧乏の神さまだって幸せになりたいと思っているのだ～",
+          "latinTitle": "Hin wa Bokura no Fuku no Kami ~Binbou no Kami-sama Datte Shiawase ni Naritai to Omotteiru no da~",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Bonbon Company",
+          "vndbId": "v10042"
+        },
+        {
+          "title": "絶体絶命少女",
+          "latinTitle": "Zettai Zetsumei Shoujo",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Taboo",
+          "vndbId": "v10217"
+        },
+        {
+          "title": "イントルーダー",
+          "latinTitle": "Intruder",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "material",
+          "vndbId": "v10533"
+        },
+        {
+          "title": "黒猫プラス",
+          "latinTitle": "Kuroneko Plus",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Grand Cross",
+          "vndbId": "v10586"
+        },
+        {
+          "title": "ニャルプラス",
+          "latinTitle": "Nyaru Plus",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Grand Cross",
+          "vndbId": "v10779"
+        },
+        {
+          "title": "僕以外の男を知らない彼女が他の男に抱かれていた －教育実習先で寝取られる彼女－",
+          "latinTitle": "Boku Igai no Otoko o Shiranai Kanojo ga Hoka no Otoko ni Dakareteita -Kyouiku Jisshuu Saki de Netorareru Kanojo-",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "material",
+          "vndbId": "v10816"
+        },
+        {
+          "title": "サノバ☆ビッチ　～早乙女野薔薇ちゃん、マジ天使（ビッチ）！～",
+          "latinTitle": "Son of a ☆ Bitch ~Saotome Nobara-chan, Maji Bitch!~",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Tangerine",
+          "vndbId": "v11089"
+        },
+        {
+          "title": "虜ノ契 ～家族のために身体を差し出す姉と妹～",
+          "latinTitle": "Toriko no Chigiri ~Kazoku no Tame ni Karada o Sashidasu Ane to Imouto~",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Guilty eX",
+          "vndbId": "v11603"
+        },
+        {
+          "title": "六花プラス",
+          "latinTitle": "Rikka Plus",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Grand Cross",
+          "vndbId": "v11902"
+        },
+        {
+          "title": "幻創のイデア～Oratorio Phantasm Historia～",
+          "latinTitle": "Gensou no Idea ~Oratorio Phantasm Historia~",
+          "chineseTitle": null,
+          "releaseYear": 2013,
+          "developer": "3rdEye",
+          "vndbId": "v11881"
+        },
+        {
+          "title": "閉じたセカイのトリコロニー",
+          "latinTitle": "Tojita Sekai no Tori Colony",
+          "chineseTitle": null,
+          "releaseYear": 2013,
+          "developer": "Tiny Bell",
+          "vndbId": "v12473"
+        },
+        {
+          "title": "Love＆Piss ～少女のガマンが世界を救う～",
+          "latinTitle": "Love & Piss ~Shoujo no Gaman ga Sekai o Sukuu~",
+          "chineseTitle": null,
+          "releaseYear": 2013,
+          "developer": "Bonbon Company",
+          "vndbId": "v12613"
+        },
+        {
+          "title": "牝鏡調教 ～メガネ少女は如何にしてキモオタ教師のものになったか～",
+          "latinTitle": "Megane Choukyou ~Megane Shoujo wa Ikan ni Shite Kimoota Kyoushi no Mono ni Natta ka~",
+          "chineseTitle": null,
+          "releaseYear": 2013,
+          "developer": "Goku-Fero",
+          "vndbId": "v12626"
+        },
+        {
+          "title": "S.D.I.-Sadistic Daughter Incident- ～ムスメに童貞を奪われるボク～",
+          "latinTitle": "S.D.I.-Sadistic Daughter Incident- ~Musume ni Doutei o Ubawareru Boku~",
+          "chineseTitle": null,
+          "releaseYear": 2013,
+          "developer": "Tangerine",
+          "vndbId": "v13762"
+        },
+        {
+          "title": "彼女が俺にくれたもの。俺が彼女にあげるもの。～KISS My Darling:めちゃ婚case3～",
+          "latinTitle": "Kanojo ga Ore ni Kureta Mono. Ore ga Kanojo ni Ageru Mono. ~KISS My Darling:Mecha-con case3~",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "Onomatope*",
+          "vndbId": "v14321"
+        },
+        {
+          "title": "超催眠術学園",
+          "latinTitle": "Chou Saiminjutsu Gakuen",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "C:drive.",
+          "vndbId": "v14614"
+        },
+        {
+          "title": "真面目と囁かれるオレを幼なじみの理彩が性的な意味も込めて陥落していく話",
+          "latinTitle": "Majime to Sasayakareru Ore o Osananajimi no Risa ga Seiteki na Imi mo Komete Kanraku Shite Iku Hanashi",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "silica gel",
+          "vndbId": "v15537"
+        },
+        {
+          "title": "真面目と囁かれるオレを地味巨乳のなずなが性的な意味も込めて陥落していく話",
+          "latinTitle": "Majime to Sasayakareru Ore o Jimi Kyonyuu no Nazuna ga Seiteki na Imi mo Komete Kanraku Shite Iku Hanashi",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "silica gel",
+          "vndbId": "v16038"
+        },
+        {
+          "title": "金髪太郎物語",
+          "latinTitle": "Kinpatsu Tarou Monogatari",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "Monomanie",
+          "vndbId": "v16102"
+        },
+        {
+          "title": "逆家庭教師 ～彼女は僕の先生にして奴隷～",
+          "latinTitle": "Gyaku Katei Kyoushi ~Kanojo wa Boku no Sensei ni Shite Dorei~",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "silica gel",
+          "vndbId": "v16306"
+        },
+        {
+          "title": "マキフェス！",
+          "latinTitle": "Maki Fes!",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "Grand Cross",
+          "vndbId": "v16484"
+        },
+        {
+          "title": "ソーサリージョーカーズ",
+          "latinTitle": "Sorcery Jokers",
+          "chineseTitle": "魔法王牌",
+          "releaseYear": 2015,
+          "developer": "3rdEye",
+          "vndbId": "v16337"
+        },
+        {
+          "title": "ツゴウノイイアイドル",
+          "latinTitle": "Tsugou no Ii Idol",
+          "chineseTitle": null,
+          "releaseYear": 2015,
+          "developer": "D:drive.",
+          "vndbId": "v16469"
+        },
+        {
+          "title": "シュウカツ家庭教師",
+          "latinTitle": "Shuukatsu Katei Kyoushi",
+          "chineseTitle": null,
+          "releaseYear": 2015,
+          "developer": "Monomanie",
+          "vndbId": "v16904"
+        },
+        {
+          "title": "吸血姫のリブラ",
+          "latinTitle": "Kyuuketsuki no Libra",
+          "chineseTitle": null,
+          "releaseYear": 2015,
+          "developer": "Onomatope*",
+          "vndbId": "v17825"
+        },
+        {
+          "title": "ご奉仕ナース ～真夜中の強精コール～",
+          "latinTitle": "Gohoushi Nurse ~Mayonaka no Kyousei Call~",
+          "chineseTitle": null,
+          "releaseYear": 2015,
+          "developer": "Hot Pink",
+          "vndbId": "v17971"
+        },
+        {
+          "title": "らぶちゃ ～つま先立ちで、瞳をとじて～",
+          "latinTitle": "Lovecha ~Tsumasakidachi de, Hitomi o Tojite~",
+          "chineseTitle": null,
+          "releaseYear": 2016,
+          "developer": "Tangerine",
+          "vndbId": "v18590"
+        },
+        {
+          "title": "ビッチ姉ちゃんが清純なはずがないっ！",
+          "latinTitle": "Bitch Nee-chan ga Seijun na Hazu ga Nai!",
+          "chineseTitle": null,
+          "releaseYear": 2016,
+          "developer": "Onomatope*Raspberry",
+          "vndbId": "v18781"
+        },
+        {
+          "title": "しぐなリストスタ～ズ!!",
+          "latinTitle": "Signalist Stars!!",
+          "chineseTitle": null,
+          "releaseYear": 2016,
+          "developer": "Ibiza",
+          "vndbId": "v19590"
+        },
+        {
+          "title": "ちっちゃな花嫁 ～まだまだつぼみだもんっ～",
+          "latinTitle": "Chiccha na Hanayome ~Mada Mada Tsubomi da mon~",
+          "chineseTitle": null,
+          "releaseYear": 2017,
+          "developer": "Galette",
+          "vndbId": "v20284"
+        },
+        {
+          "title": "ビッチ姉妹が清純なはずがないっ！！",
+          "latinTitle": "Bitch Sisters ga Seijun na Hazu ga Nai!!",
+          "chineseTitle": null,
+          "releaseYear": 2017,
+          "developer": "Onomatope*Raspberry",
+          "vndbId": "v20429"
+        },
+        {
+          "title": "鬼がくる。～姉がひん死でピンチです～",
+          "latinTitle": "Oni ga Kuru. ~Ane ga Hinshi de Pinchi Desu~",
+          "chineseTitle": "鬼来了。～姐姐遭遇了濒死危机～",
+          "releaseYear": 2017,
+          "developer": "Enishi Soft",
+          "vndbId": "v21123"
+        },
+        {
+          "title": "ビッチ学園が清純なはずがないっ！！？",
+          "latinTitle": "Bitch Gakuen ga Seijun na Hazu ga Nai!!?",
+          "chineseTitle": null,
+          "releaseYear": 2017,
+          "developer": "Onomatope*Raspberry",
+          "vndbId": "v21429"
+        },
+        {
+          "title": "Libra of the Vampire Princess: Lycoris & Aoi in \"The Promise\" PLUS Iris in \"Homeworld\"",
+          "latinTitle": "Libra of the Vampire Princess: Lycoris & Aoi in \"The Promise\" PLUS Iris in \"Homeworld\"",
+          "chineseTitle": null,
+          "releaseYear": 2017,
+          "developer": "Onomatope*",
+          "vndbId": "v21459"
+        },
+        {
+          "title": "厨二姫の帝国",
+          "latinTitle": "Chuuni Hime no Teikoku",
+          "chineseTitle": null,
+          "releaseYear": 2018,
+          "developer": "Ushimitsu Soft",
+          "vndbId": "v17900"
+        },
         {
           "title": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？",
           "latinTitle": "NUKITASHI",
@@ -93,6 +1325,62 @@
           "releaseYear": 2018,
           "developer": "Qruppo",
           "vndbId": "v22899"
+        },
+        {
+          "title": "Re:レムプラス",
+          "latinTitle": "Re:Rem Plus",
+          "chineseTitle": null,
+          "releaseYear": 2018,
+          "developer": "Grand Cross",
+          "vndbId": "v22991"
+        },
+        {
+          "title": "催眠ぱらだいす！ ～催眠術でツゴウノイイ美少女学園性活～",
+          "latinTitle": "Saimin Paradise! ~Saiminjutsu de Tsugou no Ii Bishoujo Gakuen Seikatsu~",
+          "chineseTitle": null,
+          "releaseYear": 2018,
+          "developer": "Onomatope*Raspberry",
+          "vndbId": "v23063"
+        },
+        {
+          "title": "ききミミ",
+          "latinTitle": "Kiki Mimi",
+          "chineseTitle": null,
+          "releaseYear": 2018,
+          "developer": "Kaneyasu Han",
+          "vndbId": "v23506"
+        },
+        {
+          "title": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？ 2",
+          "latinTitle": "Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii Desu ka? 2",
+          "chineseTitle": "NUKITASHI 2",
+          "releaseYear": 2019,
+          "developer": "Qruppo",
+          "vndbId": "v23741"
+        },
+        {
+          "title": "レイルロアの略奪者",
+          "latinTitle": "Raillore no Ryakudatsusha",
+          "chineseTitle": null,
+          "releaseYear": 2019,
+          "developer": "3rdEye",
+          "vndbId": "v24752"
+        },
+        {
+          "title": "スク～ル催眠ぱらだいす！～さっきまで全然好きじゃなかったのに!?～",
+          "latinTitle": "School Saimin Paradise! ~Sakki made Zenzen Suki Janakatta no ni!?~",
+          "chineseTitle": null,
+          "releaseYear": 2019,
+          "developer": "Onomatope*Raspberry",
+          "vndbId": "v25534"
+        },
+        {
+          "title": "シス△キャン",
+          "latinTitle": "Sis△Camp",
+          "chineseTitle": null,
+          "releaseYear": 2020,
+          "developer": "Onomatope*Raspberry",
+          "vndbId": "v28635"
         }
       ]
     },
@@ -446,6 +1734,978 @@
           "releaseYear": 2024,
           "developer": "ωstar",
           "vndbId": "v44184"
+        }
+      ]
+    },
+    "SYSTEMNNN": {
+      "source": "https://github.com/SIRENA-Core/SystemNNN-Emberfall/blob/cd288d9eff1c6ef6307f564d0983bc7062b0644e/README.md",
+      "works": [
+        {
+          "title": "MinDeaD BlooD ～支配者の為の狂死曲～",
+          "latinTitle": "MinDeaD BlooD ~Shihaisha no Tame no Kyoushikyoku~",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Black Cyc",
+          "vndbId": "v1060"
+        },
+        {
+          "title": "EXTRAVAGANZA ～蟲愛でる少女～",
+          "latinTitle": "EXTRAVAGANZA ~Mushi Mederu Shoujo~",
+          "chineseTitle": "虫爱少女",
+          "releaseYear": 2006,
+          "developer": "Black Cyc",
+          "vndbId": "v324"
+        },
+        {
+          "title": "ク・リトル・リトル ～魔女の使役る、蟲神の触手～",
+          "latinTitle": "Cthulhu ~Otome no Fureru, Tenshi no Yubisaki~",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Black Cyc",
+          "vndbId": "v2939"
+        },
+        {
+          "title": "獄淫の尖塔",
+          "latinTitle": "Gokuin no Sentou",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Black Cyc",
+          "vndbId": "v7022"
+        },
+        {
+          "title": "魔法美少女まじかる☆萌えりん♪S",
+          "latinTitle": "Mahou Bishoujo Magical ☆ Moerin ♪ S",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Rainbow Cyc",
+          "vndbId": "v9587"
+        },
+        {
+          "title": "劣等姦 ～優良種の身も心も壊す劣等種～",
+          "latinTitle": "Rettoukan ~Yuuryoushu no Mi mo Kokoro mo Kowasu Rettoushu~",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "CYCLET",
+          "vndbId": "v14419"
+        },
+        {
+          "title": "EXTRAVAGANZA~蟲狂編~",
+          "latinTitle": "Extravaganza ~Mushigurui Hen~",
+          "chineseTitle": null,
+          "releaseYear": 2016,
+          "developer": "Black Cyc",
+          "vndbId": "v19128"
+        },
+        {
+          "title": "サイノガミ ～破滅も来るべき事柄も、望めば手中～",
+          "latinTitle": "Sainogami ~Hametsu mo Kitarubeki Kotogara mo, Nozomeba Shuchuu~",
+          "chineseTitle": null,
+          "releaseYear": 2018,
+          "developer": "Black Cyc",
+          "vndbId": "v23750"
+        },
+        {
+          "title": "魔法少女消耗戦線 DeadΩAegis",
+          "latinTitle": "Mahou Shoujo Shoumou Sensen - DeadΩAegis",
+          "chineseTitle": "魔法少女消耗战线 死终Ω神盾",
+          "releaseYear": 2021,
+          "developer": "metalogiq",
+          "vndbId": "v29300"
+        },
+        {
+          "title": "鏖殺ノ乙女.",
+          "latinTitle": "Minagoroshi no Otome.",
+          "chineseTitle": null,
+          "releaseYear": 2024,
+          "developer": "metalogiq",
+          "vndbId": "v50985"
+        }
+      ]
+    },
+    "CMVS": {
+      "source": "https://github.com/Weiss-UltimateSavior/cmvs-rs/blob/7887d98425ad15e22f993111d293fbc7a41ab54c/docs/games/README.md",
+      "works": [
+        {
+          "title": "まじぷり -Wonder Cradle-",
+          "latinTitle": "Majipuri -Wonder Cradle-",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Purple software",
+          "vndbId": "v187"
+        },
+        {
+          "title": "まじぷり ふぁんでぃすく",
+          "latinTitle": "Majipuri -Wonder Cradle- Fandisc",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Purple software",
+          "vndbId": "v984"
+        },
+        {
+          "title": "秋色恋華",
+          "latinTitle": "Akiiro Renka",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Purple software",
+          "vndbId": "v530"
+        },
+        {
+          "title": "秋色謳華 ～秋色恋華ファンディスク～",
+          "latinTitle": "Akiiro Ouka ~Akiiro Renka Fandisc~",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Purple software",
+          "vndbId": "v1210"
+        },
+        {
+          "title": "あると",
+          "latinTitle": "Alto",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "Purple software",
+          "vndbId": "v1209"
+        },
+        {
+          "title": "みはる あるとアナザーストーリー",
+          "latinTitle": "Miharu - Alto Another Story",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "Purple software",
+          "vndbId": "v1211"
+        },
+        {
+          "title": "明日の君と逢うために",
+          "latinTitle": "Ashita no Kimi to Au Tame ni",
+          "chineseTitle": "为与明日君相逢",
+          "releaseYear": 2007,
+          "developer": "Purple software",
+          "vndbId": "v423"
+        },
+        {
+          "title": "プリミティブ リンク",
+          "latinTitle": "Primitive Link",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Purple software",
+          "vndbId": "v658"
+        },
+        {
+          "title": "春色桜瀬",
+          "latinTitle": "Haruiro Ouse",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Purple software",
+          "vndbId": "v859"
+        },
+        {
+          "title": "明日の七海と逢うために〜明日の君と逢うために〜FAN DISC",
+          "latinTitle": "Ashita no Nanami to Au Tame ni ~Ashita no Kimi to Au Tame ni~ Fandisc",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Purple software",
+          "vndbId": "v1190"
+        },
+        {
+          "title": "メモリア",
+          "latinTitle": "Memoria",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Purple software",
+          "vndbId": "v1657"
+        },
+        {
+          "title": "夏に奏でる僕らの詩",
+          "latinTitle": "Natsu ni Kanaderu Bokura no Uta",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Purple software",
+          "vndbId": "v2955"
+        },
+        {
+          "title": "初恋サクラメント",
+          "latinTitle": "Hatsukoi Sacrament",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Purple software",
+          "vndbId": "v4495"
+        },
+        {
+          "title": "未来ノスタルジア",
+          "latinTitle": "Mirai Nostalgia",
+          "chineseTitle": "未来乡愁",
+          "releaseYear": 2011,
+          "developer": "Purple software",
+          "vndbId": "v6747"
+        },
+        {
+          "title": "しあわせ家族部",
+          "latinTitle": "Shiawase Kazoku-bu",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Purple software",
+          "vndbId": "v9096"
+        },
+        {
+          "title": "ハピメア",
+          "latinTitle": "Hapymaher",
+          "chineseTitle": "HAPYMAHER",
+          "releaseYear": 2013,
+          "developer": "Purple software",
+          "vndbId": "v10957"
+        },
+        {
+          "title": "ハピメア-Fragmentation Dream-",
+          "latinTitle": "Hapymaher -Fragmentation Dream-",
+          "chineseTitle": "HAPYMAHER: Fragmentation Dream",
+          "releaseYear": 2014,
+          "developer": "Purple software",
+          "vndbId": "v13108"
+        },
+        {
+          "title": "クロノクロック",
+          "latinTitle": "Chrono Clock",
+          "chineseTitle": "柯罗的怀表",
+          "releaseYear": 2015,
+          "developer": "Purple software",
+          "vndbId": "v16208"
+        },
+        {
+          "title": "アマツツミ",
+          "latinTitle": "Amatsutsumi",
+          "chineseTitle": "天津罪",
+          "releaseYear": 2016,
+          "developer": "Purple software",
+          "vndbId": "v18852"
+        },
+        {
+          "title": "アオイトリ",
+          "latinTitle": "Aoi Tori",
+          "chineseTitle": "青鸟",
+          "releaseYear": 2017,
+          "developer": "Purple software",
+          "vndbId": "v21523"
+        },
+        {
+          "title": "リアライブ",
+          "latinTitle": "Realive",
+          "chineseTitle": "重生游戏-REALIVE-",
+          "releaseYear": 2019,
+          "developer": "Purple software",
+          "vndbId": "v24725"
+        },
+        {
+          "title": "青春フラジャイル",
+          "latinTitle": "Seishun Fragile",
+          "chineseTitle": "玻璃青春",
+          "releaseYear": 2020,
+          "developer": "Purple software",
+          "vndbId": "v28304"
+        },
+        {
+          "title": "クナド国記",
+          "latinTitle": "Kunado Kokuki",
+          "chineseTitle": "久那土国记",
+          "releaseYear": 2021,
+          "developer": "Purple software",
+          "vndbId": "v32021"
+        }
+      ]
+    },
+    "XSYS35": {
+      "source": "https://github.com/kichikuou/xsystem35-sdl2/blob/0656592803a474417142222df895ee4c093d9685/game_compatibility.md",
+      "works": [
+        {
+          "title": "Rance -光をもとめて-",
+          "latinTitle": "Rance -Hikari o Motomete-",
+          "chineseTitle": null,
+          "releaseYear": 1989,
+          "developer": "Alice Soft",
+          "vndbId": "v1414"
+        },
+        {
+          "title": "闘神都市",
+          "latinTitle": "Toushin Toshi",
+          "chineseTitle": null,
+          "releaseYear": 1990,
+          "developer": "Alice Soft",
+          "vndbId": "v888"
+        },
+        {
+          "title": "ランスII　－反逆の少女たち－",
+          "latinTitle": "Rance II -Hangyaku no Shoujo-tachi-",
+          "chineseTitle": null,
+          "releaseYear": 1990,
+          "developer": "Alice Soft",
+          "vndbId": "v1427"
+        },
+        {
+          "title": "ランス III　－リーザス陥落－",
+          "latinTitle": "Rance III - Leazas Kanraku -",
+          "chineseTitle": null,
+          "releaseYear": 1991,
+          "developer": "Alice Soft",
+          "vndbId": "v1829"
+        },
+        {
+          "title": "DALK",
+          "latinTitle": "DALK",
+          "chineseTitle": null,
+          "releaseYear": 1992,
+          "developer": "Alice Soft",
+          "vndbId": "v1798"
+        },
+        {
+          "title": "Dr.STOP!",
+          "latinTitle": "Dr.STOP!",
+          "chineseTitle": null,
+          "releaseYear": 1992,
+          "developer": "Alice Soft",
+          "vndbId": "v1828"
+        },
+        {
+          "title": "ランス IV　－教団の遺産－",
+          "latinTitle": "Rance IV - Kyoudan no Isan -",
+          "chineseTitle": null,
+          "releaseYear": 1993,
+          "developer": "Alice Soft",
+          "vndbId": "v2040"
+        },
+        {
+          "title": "闘神都市II",
+          "latinTitle": "Toushin Toshi II",
+          "chineseTitle": null,
+          "releaseYear": 1994,
+          "developer": "Alice Soft",
+          "vndbId": "v889"
+        },
+        {
+          "title": "AmbivalenZ -二律背反-",
+          "latinTitle": "AmbivalenZ -Niritsu Haihan-",
+          "chineseTitle": null,
+          "releaseYear": 1994,
+          "developer": "Alice Soft",
+          "vndbId": "v2048"
+        },
+        {
+          "title": "ランス４．１　～お薬工場を救え！～",
+          "latinTitle": "Rance 4.1 ~Okusuri Koujou o Sukue!~",
+          "chineseTitle": null,
+          "releaseYear": 1995,
+          "developer": "Alice Soft",
+          "vndbId": "v2043"
+        },
+        {
+          "title": "ランス４．２　～エンジェル組～",
+          "latinTitle": "Rance 4.2 ~Angelgumi~",
+          "chineseTitle": null,
+          "releaseYear": 1995,
+          "developer": "Alice Soft",
+          "vndbId": "v2044"
+        },
+        {
+          "title": "鬼畜王ランス",
+          "latinTitle": "Kichikuou Rance",
+          "chineseTitle": null,
+          "releaseYear": 1996,
+          "developer": "Alice Soft",
+          "vndbId": "v2045"
+        },
+        {
+          "title": "学園KING －日出彦 学校をつくる－",
+          "latinTitle": "Gakuen King -Hidehiko Gakkou o Tsukuru-",
+          "chineseTitle": null,
+          "releaseYear": 1996,
+          "developer": "Alice Soft",
+          "vndbId": "v2461"
+        },
+        {
+          "title": "アトラク=ナクア",
+          "latinTitle": "ATLACH=NACHA",
+          "chineseTitle": "阿特拉克=纳克亚",
+          "releaseYear": 1997,
+          "developer": "Alice Soft",
+          "vndbId": "v163"
+        },
+        {
+          "title": "零式",
+          "latinTitle": "Zero Shiki",
+          "chineseTitle": null,
+          "releaseYear": 1997,
+          "developer": "Alice Soft",
+          "vndbId": "v1826"
+        },
+        {
+          "title": "人間狩り",
+          "latinTitle": "Ningen Gari",
+          "chineseTitle": null,
+          "releaseYear": 1997,
+          "developer": "Alice Soft",
+          "vndbId": "v1827"
+        },
+        {
+          "title": "かえるにょ・ぱにょ～ん",
+          "latinTitle": "Kaeru nyo Panyon",
+          "chineseTitle": null,
+          "releaseYear": 1997,
+          "developer": "Alice Soft",
+          "vndbId": "v1841"
+        },
+        {
+          "title": "戦巫女 －Vestal virgin－",
+          "latinTitle": "Ikusa Miko -Vestal Virgin-",
+          "chineseTitle": null,
+          "releaseYear": 1997,
+          "developer": "Alice Soft",
+          "vndbId": "v3083"
+        },
+        {
+          "title": "いけないかつみ先生 ～患者さんおいたはだめよん～",
+          "latinTitle": "Ikenai Katsumi Sensei ~Kanja-san Oita wa Dame Yon~",
+          "chineseTitle": null,
+          "releaseYear": 1997,
+          "developer": "Alice Soft",
+          "vndbId": "v4515"
+        },
+        {
+          "title": "DiaboLiQuE－デアボリカ－",
+          "latinTitle": "DiaboLiQuE",
+          "chineseTitle": null,
+          "releaseYear": 1998,
+          "developer": "Alice Soft",
+          "vndbId": "v2261"
+        },
+        {
+          "title": "王道勇者",
+          "latinTitle": "Oudou Yuusha",
+          "chineseTitle": null,
+          "releaseYear": 1998,
+          "developer": "Alice Soft",
+          "vndbId": "v4476"
+        },
+        {
+          "title": "ぱすてるチャイム－恋のスキルアップ－",
+          "latinTitle": "Pastel Chime -Koi no Skill Up-",
+          "chineseTitle": null,
+          "releaseYear": 1998,
+          "developer": "Alice Soft",
+          "vndbId": "v4693"
+        },
+        {
+          "title": "学園KING番外編 -日出彦 カレーをつくる-",
+          "latinTitle": "Gakuen King Bangai Hen -Hidehiko Curry o Tsukuru-",
+          "chineseTitle": null,
+          "releaseYear": 1998,
+          "developer": "Alice Soft",
+          "vndbId": "v20390"
+        },
+        {
+          "title": "蒼海に堕ちて…",
+          "latinTitle": "Umi ni Ochite...",
+          "chineseTitle": null,
+          "releaseYear": 1998,
+          "developer": "Alice Soft",
+          "vndbId": "v20391"
+        },
+        {
+          "title": "DARCROWS -ダークロウズ-",
+          "latinTitle": "DARCROWS",
+          "chineseTitle": null,
+          "releaseYear": 1999,
+          "developer": "Alice Soft",
+          "vndbId": "v1095"
+        },
+        {
+          "title": "ママトト ～a record of war～",
+          "latinTitle": "Mamatoto ~a record of war~",
+          "chineseTitle": null,
+          "releaseYear": 1999,
+          "developer": "Alice Soft",
+          "vndbId": "v1860"
+        },
+        {
+          "title": "HUSHABY BABY",
+          "latinTitle": "HUSHABY BABY",
+          "chineseTitle": null,
+          "releaseYear": 1999,
+          "developer": "Alice Soft",
+          "vndbId": "v3049"
+        },
+        {
+          "title": "ぷろすちゅ★でんとGood",
+          "latinTitle": "Prostu★dent Good",
+          "chineseTitle": null,
+          "releaseYear": 1999,
+          "developer": "Alice Soft",
+          "vndbId": "v4702"
+        },
+        {
+          "title": "守り神様",
+          "latinTitle": "Mamorigami-sama",
+          "chineseTitle": null,
+          "releaseYear": 1999,
+          "developer": "Alice Soft",
+          "vndbId": "v4746"
+        },
+        {
+          "title": "メイドのススメ",
+          "latinTitle": "Maid no Susume",
+          "chineseTitle": null,
+          "releaseYear": 1999,
+          "developer": "Alice Soft",
+          "vndbId": "v20392"
+        },
+        {
+          "title": "学園漂流戦記",
+          "latinTitle": "Gakuen Hyouryuu Senki",
+          "chineseTitle": null,
+          "releaseYear": 1999,
+          "developer": "Alice Soft",
+          "vndbId": "v20393"
+        },
+        {
+          "title": "おせろっと",
+          "latinTitle": "Oserotto",
+          "chineseTitle": null,
+          "releaseYear": 1999,
+          "developer": "Grace",
+          "vndbId": "v56058"
+        },
+        {
+          "title": "これD.P.S.？",
+          "latinTitle": "Kore D.P.S.?",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Alice Soft",
+          "vndbId": "v1825"
+        },
+        {
+          "title": "隠れ月",
+          "latinTitle": "Kakurezuki",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Alice Blue",
+          "vndbId": "v3264"
+        },
+        {
+          "title": "PERSIOM‐約束の集う場所‐",
+          "latinTitle": "Persiom -Yakusoku no Tsudou Basho-",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Alice Soft",
+          "vndbId": "v4477"
+        },
+        {
+          "title": "See In 青 －シーンAO－",
+          "latinTitle": "See in Ao",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Alice Soft",
+          "vndbId": "v4771"
+        },
+        {
+          "title": "学園漂流戦記 第2話",
+          "latinTitle": "Gakuen Hyouryuu Senki Dai 2 Wa",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Alice Soft",
+          "vndbId": "v20394"
+        },
+        {
+          "title": "妖精",
+          "latinTitle": "Yousei",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Alice Soft",
+          "vndbId": "v20395"
+        },
+        {
+          "title": "キャロル～聖なる鐘が響く夜～",
+          "latinTitle": "Carol ~Seinaru Kane ga Hibiku Yoru~",
+          "chineseTitle": null,
+          "releaseYear": 2000,
+          "developer": "Grace",
+          "vndbId": "v56060"
+        },
+        {
+          "title": "大悪司",
+          "latinTitle": "Daiakuji",
+          "chineseTitle": null,
+          "releaseYear": 2001,
+          "developer": "Alice Soft",
+          "vndbId": "v298"
+        },
+        {
+          "title": "Only you -リ・クルス-",
+          "latinTitle": "Only You -Re Cross-",
+          "chineseTitle": null,
+          "releaseYear": 2001,
+          "developer": "Alice Soft",
+          "vndbId": "v2000"
+        },
+        {
+          "title": "王子さまＬｖ１",
+          "latinTitle": "Ouji-sama Lv1",
+          "chineseTitle": null,
+          "releaseYear": 2001,
+          "developer": "Alice Blue",
+          "vndbId": "v3265"
+        },
+        {
+          "title": "超昂天使エスカレイヤー",
+          "latinTitle": "Choukou Tenshi Escalayer",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "Alice Soft",
+          "vndbId": "v311"
+        },
+        {
+          "title": "妻みぐい",
+          "latinTitle": "Tsumamigui",
+          "chineseTitle": "妻中蜜",
+          "releaseYear": 2002,
+          "developer": "Alice Soft",
+          "vndbId": "v1125"
+        },
+        {
+          "title": "俺の下であがけ",
+          "latinTitle": "Ore no Shita de Agake",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "Alice Blue",
+          "vndbId": "v1395"
+        },
+        {
+          "title": "ランス５Ｄ －ひとりぼっちの女の子－",
+          "latinTitle": "Rance 5D - Hitoribocchi no Onna no Ko -",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "Alice Soft",
+          "vndbId": "v2046"
+        },
+        {
+          "title": "王子さまLv1.5",
+          "latinTitle": "Ouji-sama Lv1.5",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "Alice Blue",
+          "vndbId": "v44201"
+        },
+        {
+          "title": "シェル・クレイル～愛しあう逃避の中で～",
+          "latinTitle": "Les Chairs Cruelles ~Aishiau Touhi no Naka de~",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Alice Soft",
+          "vndbId": "v493"
+        },
+        {
+          "title": "妻みぐい2",
+          "latinTitle": "Tsumamigui 2",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Alice Soft",
+          "vndbId": "v1110"
+        },
+        {
+          "title": "楽園行 -RAKUENYUKI-",
+          "latinTitle": "Rakuen Yuki",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Alice Blue",
+          "vndbId": "v2460"
+        },
+        {
+          "title": "ナイトデーモン－夢鬼－",
+          "latinTitle": "Night Demon -Yume Oni-",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Alice Soft",
+          "vndbId": "v5896"
+        }
+      ]
+    },
+    "XSYS4": {
+      "source": "https://github.com/nunuhara/xsystem4/blob/d7aa792d448a6bba803127e71a81b7b04d0fed9f/game_compatibility.md",
+      "works": [
+        {
+          "title": "DALK外伝",
+          "latinTitle": "Dalk Gaiden",
+          "chineseTitle": null,
+          "releaseYear": 2002,
+          "developer": "Alice Soft",
+          "vndbId": "v1807"
+        },
+        {
+          "title": "大番長 -Big Bang Age-",
+          "latinTitle": "Daibanchou -Big Bang Age-",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Alice Soft",
+          "vndbId": "v299"
+        },
+        {
+          "title": "ままにょにょ",
+          "latinTitle": "Mamanyonyo",
+          "chineseTitle": null,
+          "releaseYear": 2003,
+          "developer": "Alice Soft",
+          "vndbId": "v1111"
+        },
+        {
+          "title": "鈴宮刑務娼館",
+          "latinTitle": "Suzumiya Keimu Shoukan",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v2033"
+        },
+        {
+          "title": "しまいま。",
+          "latinTitle": "Shimaima.",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v2034"
+        },
+        {
+          "title": "ウルトラ魔法少女まなな vol.1",
+          "latinTitle": "Ultra Mahou Shoujo Manana vol.1",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v2036"
+        },
+        {
+          "title": "ウルトラ魔法少女まなな vol.2",
+          "latinTitle": "Ultra Mahou Shoujo Manana vol.2",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v2037"
+        },
+        {
+          "title": "ウルトラ魔法少女まなな vol.3",
+          "latinTitle": "Ultra Mahou Shoujo Manana vol.3",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v2038"
+        },
+        {
+          "title": "RanceVI -ゼス崩壊-",
+          "latinTitle": "Rance VI - Zeth Houkai -",
+          "chineseTitle": "兰斯6 -赛斯崩坏-",
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v2047"
+        },
+        {
+          "title": "エルメイフラワー",
+          "latinTitle": "El Mayflower",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v21749"
+        },
+        {
+          "title": "ランス６その後",
+          "latinTitle": "Rance VI Sonogo",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v29842"
+        },
+        {
+          "title": "大番長外伝",
+          "latinTitle": "Daibanchou Gaiden",
+          "chineseTitle": null,
+          "releaseYear": 2004,
+          "developer": "Alice Soft",
+          "vndbId": "v30469"
+        },
+        {
+          "title": "GALZOOアイランド",
+          "latinTitle": "Galzoo Island",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Alice Soft",
+          "vndbId": "v334"
+        },
+        {
+          "title": "ぱすてるチャイムContinue",
+          "latinTitle": "Pastel Chime Continue",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Alice Soft",
+          "vndbId": "v1080"
+        },
+        {
+          "title": "ウルトラ魔法少女まなな vol.4",
+          "latinTitle": "Ultra Mahou Shoujo Manana vol.4",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Alice Soft",
+          "vndbId": "v2039"
+        },
+        {
+          "title": "ウルトラ魔法少女まなな vol.5",
+          "latinTitle": "Ultra Mahou Shoujo Manana vol.5",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Alice Soft",
+          "vndbId": "v2041"
+        },
+        {
+          "title": "神武－カムナガラ－壱・弐・参",
+          "latinTitle": "Jinmu - Kamunagara - Ichi Ni San",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Alice Soft",
+          "vndbId": "v3104"
+        },
+        {
+          "title": "ぱすちゃC＋＋",
+          "latinTitle": "Pascha C++",
+          "chineseTitle": null,
+          "releaseYear": 2005,
+          "developer": "Alice Soft",
+          "vndbId": "v4758"
+        },
+        {
+          "title": "戦国ランス",
+          "latinTitle": "Sengoku Rance",
+          "chineseTitle": "战国兰斯",
+          "releaseYear": 2006,
+          "developer": "Alice Soft",
+          "vndbId": "v487"
+        },
+        {
+          "title": "よくばりサボテン",
+          "latinTitle": "Yokubari Saboten",
+          "chineseTitle": null,
+          "releaseYear": 2006,
+          "developer": "Alice Soft",
+          "vndbId": "v502"
+        },
+        {
+          "title": "お嬢様をいいなりにするゲーム",
+          "latinTitle": "Ojou-sama o Iinari ni Suru Game",
+          "chineseTitle": null,
+          "releaseYear": 2007,
+          "developer": "Alice Soft",
+          "vndbId": "v411"
+        },
+        {
+          "title": "闘神都市III",
+          "latinTitle": "Toushin Toshi III",
+          "chineseTitle": "斗神都市 3",
+          "releaseYear": 2008,
+          "developer": "Alice Soft",
+          "vndbId": "v849"
+        },
+        {
+          "title": "エドランゼ ～Come on!水戸姫様～",
+          "latinTitle": "Edo Ranze ~Come on! Mito Hime-sama~",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Alice Soft",
+          "vndbId": "v2289"
+        },
+        {
+          "title": "戦国ランス～三匹が斬ったり突いたり燃やしたり -slash!thrust!burn!-",
+          "latinTitle": "Sengoku Rance ~Sanbiki ga Kittari Tsuitari Moyashitari -Slash! Thrust! Burn!-",
+          "chineseTitle": null,
+          "releaseYear": 2008,
+          "developer": "Alice Soft",
+          "vndbId": "v31408"
+        },
+        {
+          "title": "僕だけの保健室",
+          "latinTitle": "Boku Dake no Hokenshitsu",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Alice Soft",
+          "vndbId": "v2029"
+        },
+        {
+          "title": "はるうられ -校内赤線区域-",
+          "latinTitle": "Haru Urare -Kounai Akasen Kuiki-",
+          "chineseTitle": null,
+          "releaseYear": 2009,
+          "developer": "Alice Soft",
+          "vndbId": "v3096"
+        },
+        {
+          "title": "ランス02改 反逆の少女たち",
+          "latinTitle": "Rance 02 Kai - Hangyaku no Shoujo-tachi -",
+          "chineseTitle": "兰斯02 -反叛的少女们",
+          "releaseYear": 2009,
+          "developer": "Alice Soft",
+          "vndbId": "v18970"
+        },
+        {
+          "title": "大帝国",
+          "latinTitle": "Daiteikoku",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Alice Soft",
+          "vndbId": "v3066"
+        },
+        {
+          "title": "ランス・クエスト",
+          "latinTitle": "Rance Quest",
+          "chineseTitle": null,
+          "releaseYear": 2011,
+          "developer": "Alice Soft",
+          "vndbId": "v6985"
+        },
+        {
+          "title": "パステルチャイム3 バインドシーカー",
+          "latinTitle": "Pastel Chime 3 Bind Seeker",
+          "chineseTitle": "粉彩铃音3",
+          "releaseYear": 2013,
+          "developer": "Alice Soft",
+          "vndbId": "v11292"
+        },
+        {
+          "title": "パスチャ３　プラスコンテンツ",
+          "latinTitle": "Pascha3 Plus Contents",
+          "chineseTitle": null,
+          "releaseYear": 2013,
+          "developer": "Alice Soft",
+          "vndbId": "v12267"
+        },
+        {
+          "title": "ランス01 光をもとめて",
+          "latinTitle": "Rance 01 - Hikari o Motomete -",
+          "chineseTitle": "兰斯01 - 寻找小光",
+          "releaseYear": 2013,
+          "developer": "Alice Soft",
+          "vndbId": "v14022"
+        },
+        {
+          "title": "ランスIX－ヘルマン革命－",
+          "latinTitle": "Rance IX - Helman Kakumei -",
+          "chineseTitle": "兰斯9 赫尔曼革命",
+          "releaseYear": 2014,
+          "developer": "Alice Soft",
+          "vndbId": "v13802"
+        },
+        {
+          "title": "武想少女隊ぶれいど☆ブライダーズ",
+          "latinTitle": "Busou Shoujotai Blade☆Briders",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "Alice Soft",
+          "vndbId": "v15652"
+        },
+        {
+          "title": "イブニクル",
+          "latinTitle": "Evenicle",
+          "chineseTitle": "夏娃年代记",
+          "releaseYear": 2015,
+          "developer": "Alice Soft",
+          "vndbId": "v16640"
         }
       ]
     }

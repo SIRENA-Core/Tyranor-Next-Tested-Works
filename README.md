@@ -2,7 +2,7 @@
 
 [Tyranor Next](https://github.com/SIRENA-Core/Tyranor-Next) 引擎页「已测试游戏」的名单。App 直接读取 `main` 分支的 [`tested-works.json`](tested-works.json)，合并到 `main` 后一般几分钟内生效，不需要更新 App。
 
-列入名单只表示在 Android 上实测过，不表示能完整通关。
+列入名单只表示对应引擎或其含 Android 实现的上游已有可运行实测记录，不表示所有设备或完整剧情均无问题。
 
 ## 添加游戏
 
@@ -28,11 +28,32 @@
 | `developer` | 主要开发会社，写法照 VNDB；不确定就写 `null` |
 | `vndbId` | VNDB 作品页 `v…` 或发行页 `r…` 的编号，全表不能重复；点条目会打开这个页面 |
 
-引擎下的 `source` 是实测记录的出处，指向固定提交的 GitHub 链接。加游戏时改成新记录所在的提交。
+引擎下的 `source` 是实测记录的出处，指向固定 40 位提交号的 GitHub 文件链接。加游戏时改成新记录所在的提交。
 
-只收在 Android 上实测过的作品。只在电脑上测过、只能识别，或者在 VNDB 查不到的，都不收。
+只收实际可玩且有 VNDB 条目的作品。未测试、仅基础档案、缺 key、不可运行，或在 VNDB 查不到的，都不收。同作不同译版、试玩版或重制合集按 VNDB 去重，避免重复收录。
 
 删游戏时直接删掉那一条。某个引擎的游戏全删了，就把整段引擎一起删掉。
+
+## 上游数据来源与更新说明
+
+当引擎的 TYN 专用仓库或**本身包含 Android 实现的上游引擎仓库**维护有实测/兼容表时，可以直接复用其实际可玩目录来更新 `tested-works.json`（面向 AI Agent 的完整维护手册见 [`AGENTS.md`](AGENTS.md)）：
+
+| 引擎编号 | 上游仓库与兼容表文件 | 收录筛选规则 | 状态 |
+| --- | --- | --- | --- |
+| `AGE` | [SIRENA-Core/Tyranor-Next-AGE](https://github.com/SIRENA-Core/Tyranor-Next-AGE) — `README.md` | 实测通过作品 | 已收录 |
+| `AI5WIN` | [SIRENA-Core/Tyranor-Next-AI5WIN](https://github.com/SIRENA-Core/Tyranor-Next-AI5WIN) — `CHANGELOG.md` | 实测通过作品 | 已收录 |
+| `CMVS` | [Weiss-UltimateSavior/cmvs-rs](https://github.com/Weiss-UltimateSavior/cmvs-rs) — `docs/games/README.md` | 已适配可运行作品（排除「仅基础档案，尚未适配运行」） | 已收录 |
+| `IMPACTO` | [SIRENA-Core/Tyranor-Next-MAGES](https://github.com/SIRENA-Core/Tyranor-Next-MAGES) — `README.md` | 实测通过作品 | 已收录 |
+| `MAJIRO` | [SIRENA-Core/Tyranor-Next-Majiro](https://github.com/SIRENA-Core/Tyranor-Next-Majiro) — `README.md` | 实测通过作品 | 已收录 |
+| `MINORI` | [SIRENA-Core/Tyranor-Next-Minori](https://github.com/SIRENA-Core/Tyranor-Next-Minori) — `README.md` | 实测通过作品 | 已收录 |
+| `N2SYSTEM` | [SIRENA-Core/Tyranor-Next-N2System](https://github.com/SIRENA-Core/Tyranor-Next-N2System) — `docs/validation.md` | 实测通过作品 | 已收录 |
+| `QLIE` | [SIRENA-Core/Tyranor-Next-QLIE](https://github.com/SIRENA-Core/Tyranor-Next-QLIE) — `SUPPORTED-WORKS.md` | 实测通过作品 | 已收录 |
+| `SHIINARIO` | [kagaminehaku/OpenShiina](https://github.com/kagaminehaku/OpenShiina) — `docs/compatibility.md`（另可参考 [Tyranor-Next-ShiinaRio](https://github.com/SIRENA-Core/Tyranor-Next-ShiinaRio)） | 仅收 `✅ Plays through` 与 `🟢 Plays`（排除 `🔒 No keys`、试玩版及重复译版） | 已收录 |
+| `SYSTEMNNN` | [SIRENA-Core/SystemNNN-Emberfall](https://github.com/SIRENA-Core/SystemNNN-Emberfall) — `README.md` | 「移植测试游戏」中实测可玩作品 | 已收录 |
+| `XSYS35` | [kichikuou/xsystem35-sdl2](https://github.com/kichikuou/xsystem35-sdl2) — `game_compatibility.md` | 仅收 `Supported` 行，按 VNDB 去重 | 已收录 |
+| `XSYS4` | [nunuhara/xsystem4](https://github.com/nunuhara/xsystem4) — `game_compatibility.md`（Android 端：[xsystem4-android](https://github.com/kichikuou/xsystem4-android)） | 仅收 `Supported` 行，按 VNDB 去重 | 已收录 |
+| `CATSYSTEM2` | [SIRENA-Core/ocs2](https://github.com/SIRENA-Core/ocs2) — `README.md` | 实测可玩作品 | 待主线接入（接入后需写 `minAppVersion`） |
+| `IKURAGDL` | [VienDesuPorting/ikuradroid](https://github.com/VienDesuPorting/ikuradroid) — `COMPATIBILITY.en.md` | 仅收可运行/可玩行 | 待主线接入（接入后需同步加入 `validate.py` 的 `ENGINES`） |
 
 ## 新增引擎
 
@@ -68,7 +89,7 @@ App 会忽略不认识的引擎和格式不对的条目，其余条目照常显�
 提交前运行（只需要 Python 3）：
 
 ```
-python scripts/validate.py
+python3 scripts/validate.py
 ```
 
 PR 和 `main` 会自动运行同一个检查。`main` 检查通过后，还会刷新备用下载地址 jsDelivr 的缓存。
