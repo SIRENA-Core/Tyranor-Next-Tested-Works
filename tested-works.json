@@ -2708,51 +2708,6 @@
           "vndbId": "v16640"
         }
       ]
-    },
-    "ARTEMIS": {
-      "source": "https://github.com/SIRENA-Core/artemis-compat/blob/f5b0c73ab23d8403294e73a4a35e0d4d8e3db026/docs/verification.md",
-      "works": [
-        {
-          "title": "ハミダシクリエイティブ",
-          "latinTitle": "Hamidashi Creative",
-          "chineseTitle": "常轨脱离Creative",
-          "releaseYear": 2020,
-          "developer": "Madosoft",
-          "vndbId": "v27449"
-        },
-        {
-          "title": "ハミダシクリエイティブ凸",
-          "latinTitle": "Hamidashi Creative Totsu",
-          "chineseTitle": "常轨脱离Creative凸",
-          "releaseYear": 2022,
-          "developer": "Madosoft",
-          "vndbId": "v33205"
-        },
-        {
-          "title": "きら☆かの",
-          "latinTitle": "Kira☆Kano",
-          "chineseTitle": "闪亮☆女友",
-          "releaseYear": 2024,
-          "developer": "Lump of Sugar",
-          "vndbId": "v50832"
-        },
-        {
-          "title": "アマカノ３",
-          "latinTitle": "Amakano 3",
-          "chineseTitle": "甜蜜女友 3",
-          "releaseYear": 2025,
-          "developer": "Azarashi Soft",
-          "vndbId": "v50215"
-        },
-        {
-          "title": "ハミダシクリエイティブRe:Re:call",
-          "latinTitle": "Hamidashi Creative Re:Re:call",
-          "chineseTitle": "常轨脱离Creative Re:Re:call",
-          "releaseYear": 2025,
-          "developer": "Madosoft",
-          "vndbId": "v53590"
-        }
-      ]
     }
   }
 }

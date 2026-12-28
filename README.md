@@ -42,7 +42,6 @@
 | --- | --- | --- | --- |
 | `AGE` | [SIRENA-Core/Tyranor-Next-AGE](https://github.com/SIRENA-Core/Tyranor-Next-AGE) — `README.md` | 实测通过作品 | 已收录 |
 | `AI5WIN` | [SIRENA-Core/Tyranor-Next-AI5WIN](https://github.com/SIRENA-Core/Tyranor-Next-AI5WIN) — `CHANGELOG.md` | 实测通过作品 | 已收录 |
-| `ARTEMIS` | [SIRENA-Core/artemis-compat](https://github.com/SIRENA-Core/artemis-compat) — `docs/verification.md` | 「已实测游戏」中实际可玩作品 | 已收录 |
 | `CMVS` | [Weiss-UltimateSavior/cmvs-rs](https://github.com/Weiss-UltimateSavior/cmvs-rs) — `docs/games/README.md` | 已适配可运行作品（排除「仅基础档案，尚未适配运行」） | 已收录 |
 | `IMPACTO` | [SIRENA-Core/Tyranor-Next-MAGES](https://github.com/SIRENA-Core/Tyranor-Next-MAGES) — `README.md` | 实测通过作品 | 已收录 |
 | `MAJIRO` | [SIRENA-Core/Tyranor-Next-Majiro](https://github.com/SIRENA-Core/Tyranor-Next-Majiro) — `README.md` | 实测通过作品 | 已收录 |
