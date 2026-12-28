@@ -2708,6 +2708,180 @@
           "vndbId": "v16640"
         }
       ]
+    },
+    "CATSYSTEM2": {
+      "minAppVersion": "1.90",
+      "source": "https://github.com/SIRENA-Core/ocs2/blob/fafa5c5a1ce38f01bee87990765120a971abdabc/README.md",
+      "works": [
+        {
+          "title": "魔界天使ジブリール4",
+          "latinTitle": "Makai Tenshi Djibril 4",
+          "chineseTitle": null,
+          "releaseYear": 2010,
+          "developer": "Frontwing",
+          "vndbId": "v3307"
+        },
+        {
+          "title": "グリザイアの果実 -LE FRUIT DE LA GRISAIA-",
+          "latinTitle": "Grisaia no Kajitsu -LE FRUIT DE LA GRISAIA-",
+          "chineseTitle": "灰色的果实 -LE FRUIT DE LA GRISAIA-",
+          "releaseYear": 2011,
+          "developer": "Frontwing",
+          "vndbId": "v5154"
+        },
+        {
+          "title": "グリザイアの迷宮 -LE LABYRINTHE DE LA GRISAIA-",
+          "latinTitle": "Grisaia no Meikyuu -LE LABYRINTHE DE LA GRISAIA-",
+          "chineseTitle": "灰色的迷宫",
+          "releaseYear": 2012,
+          "developer": "Frontwing",
+          "vndbId": "v7723"
+        },
+        {
+          "title": "フツウノファンタジー",
+          "latinTitle": "Futsuu no Fantasy",
+          "chineseTitle": null,
+          "releaseYear": 2012,
+          "developer": "Ex-One",
+          "vndbId": "v9734"
+        },
+        {
+          "title": "グリザイアの楽園 -LE EDEN DE LA GRISAIA-",
+          "latinTitle": "Grisaia no Rakuen -LE EDEN DE LA GRISAIA-",
+          "chineseTitle": "灰色的乐园",
+          "releaseYear": 2013,
+          "developer": "Frontwing",
+          "vndbId": "v7724"
+        },
+        {
+          "title": "ガールズbeアンビシャス！",
+          "latinTitle": "Girls Be Ambitious!",
+          "chineseTitle": null,
+          "releaseYear": 2013,
+          "developer": "SCORE",
+          "vndbId": "v12435"
+        },
+        {
+          "title": "春風センセーション！",
+          "latinTitle": "Harukaze Sensation!",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "Windmill Oasis",
+          "vndbId": "v14896"
+        },
+        {
+          "title": "アマカノ",
+          "latinTitle": "Amakano",
+          "chineseTitle": null,
+          "releaseYear": 2014,
+          "developer": "Azarashi Soft",
+          "vndbId": "v15679"
+        },
+        {
+          "title": "ゆきこいめると",
+          "latinTitle": "Yuki Koi Melt",
+          "chineseTitle": "雪恋交融",
+          "releaseYear": 2015,
+          "developer": "Frontwing",
+          "vndbId": "v15064"
+        },
+        {
+          "title": "アマカノ～Second Season～",
+          "latinTitle": "Amakano ~Second Season~",
+          "chineseTitle": null,
+          "releaseYear": 2015,
+          "developer": "Azarashi Soft",
+          "vndbId": "v17843"
+        },
+        {
+          "title": "グリザイアの残光",
+          "latinTitle": "Grisaia no Zankou",
+          "chineseTitle": "灰色的残光",
+          "releaseYear": 2015,
+          "developer": "Frontwing",
+          "vndbId": "v18831"
+        },
+        {
+          "title": "ISLAND",
+          "latinTitle": "ISLAND",
+          "chineseTitle": "ISLAND",
+          "releaseYear": 2016,
+          "developer": "Frontwing",
+          "vndbId": "v18498"
+        },
+        {
+          "title": "初恋サンカイメ",
+          "latinTitle": "Hatsukoi Sankaime",
+          "chineseTitle": null,
+          "releaseYear": 2016,
+          "developer": "Windmill",
+          "vndbId": "v19737"
+        },
+        {
+          "title": "ニュートンと林檎の樹",
+          "latinTitle": "Newton to Ringo no Ki",
+          "chineseTitle": "牛顿与苹果树",
+          "releaseYear": 2017,
+          "developer": "Laplacian",
+          "vndbId": "v20330"
+        },
+        {
+          "title": "恋ニ、甘味ヲソエテ２",
+          "latinTitle": "Koi ni, Kanmi o Soete 2",
+          "chineseTitle": null,
+          "releaseYear": 2018,
+          "developer": "Canvas+Garden",
+          "vndbId": "v24626"
+        },
+        {
+          "title": "アイコトバ",
+          "latinTitle": "Aikotoba",
+          "chineseTitle": "密语",
+          "releaseYear": 2019,
+          "developer": "Azarashi Soft+1",
+          "vndbId": "v26537"
+        },
+        {
+          "title": "アマカノ２",
+          "latinTitle": "Amakano 2",
+          "chineseTitle": "甜蜜女友2",
+          "releaseYear": 2020,
+          "developer": "Azarashi Soft",
+          "vndbId": "v26307"
+        },
+        {
+          "title": "人類最強性欲の嫁の実家",
+          "latinTitle": "Jinrui Saikyou Seiyoku no Yome no Jikka",
+          "chineseTitle": null,
+          "releaseYear": 2021,
+          "developer": "PRINCIPIA",
+          "vndbId": "v31428"
+        },
+        {
+          "title": "人類最強性欲の嫁の姉",
+          "latinTitle": "Jinrui Saikyou Seiyoku no Yome no Ane",
+          "chineseTitle": null,
+          "releaseYear": 2022,
+          "developer": "PRINCIPIA",
+          "vndbId": "v36118"
+        },
+        {
+          "title": "アマカノ２＋",
+          "latinTitle": "Amakano 2+",
+          "chineseTitle": "甜蜜女友2+",
+          "releaseYear": 2023,
+          "developer": "Azarashi Soft",
+          "vndbId": "v31813"
+        },
+        {
+          "title": "真・恋姫†英雄譚 外伝 白月の灯火",
+          "latinTitle": "Shin Koihime † Eiyuutan - Gaiden - Hakugetsu no Tomoshibi",
+          "chineseTitle": null,
+          "releaseYear": 2023,
+          "developer": "BaseSon",
+          "vndbId": "v31817"
+        }
+      ]
     }
   }
 }

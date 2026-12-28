@@ -13,12 +13,13 @@
 
 ## 2. 各引擎上游名单来源总表
 
-### 2.1 主线已接入、已收录的 12 个引擎
+### 2.1 主线已接入、已收录的 13 个引擎
 
 | 引擎 ID | TYN 形态 | 上游仓库 URL | 实测 / 兼容表文件路径 | 收录筛选规则 | 主线状态 |
 | --- | --- | --- | --- | --- | --- |
 | `AGE` | 外置模块 | `https://github.com/SIRENA-Core/Tyranor-Next-AGE` | `README.md` | 实测通过作品 | 已接入 |
 | `AI5WIN` | 外置模块 | `https://github.com/SIRENA-Core/Tyranor-Next-AI5WIN` | `CHANGELOG.md` | 实测通过作品 | 已接入 |
+| `CATSYSTEM2` | 内置原生（`ocs2`） | `https://github.com/SIRENA-Core/ocs2` | `README.md` | 实测可玩作品 | 已接入（保留 `minAppVersion` 为 `1.90`） |
 | `CMVS` | 外置模块 | `https://github.com/Weiss-UltimateSavior/cmvs-rs` | `docs/games/README.md` | 已适配可运行作品；**排除**「仅基础档案，尚未适配运行」 | 已接入 |
 | `IMPACTO` | 外置模块 | `https://github.com/SIRENA-Core/Tyranor-Next-MAGES` | `README.md` | 实测通过作品 | 已接入 |
 | `MAJIRO` | 外置模块 | `https://github.com/SIRENA-Core/Tyranor-Next-Majiro` | `README.md` | 实测通过作品 | 已接入 |
@@ -34,7 +35,6 @@
 
 | 引擎 ID | 预期 TYN 形态 | 上游仓库 URL | 实测 / 兼容表文件路径 | 收录筛选规则 | 接入时注意事项 |
 | --- | --- | --- | --- | --- | --- |
-| `CATSYSTEM2` | 内置原生（`ocs2`） | `https://github.com/SIRENA-Core/ocs2` | `README.md` | 实测可玩作品 | TYN 主线切到 `ocs2` 后补充，并务必设置 `minAppVersion` |
 | `IKURAGDL` | 待定（外置/内置） | `https://github.com/VienDesuPorting/ikuradroid` | `COMPATIBILITY.en.md` | 仅收实际可玩/可运行行 | TYN 主线接入 `EngineType` 后，先将引擎 ID 加入 `scripts/validate.py` 的 `ENGINES` |
 
 ### 2.3 暂不收录与目前无结构化上游作品表的其余引擎
