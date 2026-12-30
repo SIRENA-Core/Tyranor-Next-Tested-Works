@@ -52,7 +52,7 @@
 | `SYSTEMNNN` | [SIRENA-Core/SystemNNN-Emberfall](https://github.com/SIRENA-Core/SystemNNN-Emberfall) — `README.md` | 「移植测试游戏」中实测可玩作品 | 已收录 |
 | `XSYS35` | [kichikuou/xsystem35-sdl2](https://github.com/kichikuou/xsystem35-sdl2) — `game_compatibility.md` | 仅收 `Supported` 行，按 VNDB 去重 | 已收录 |
 | `XSYS4` | [nunuhara/xsystem4](https://github.com/nunuhara/xsystem4) — `game_compatibility.md`（Android 端：[xsystem4-android](https://github.com/kichikuou/xsystem4-android)） | 仅收 `Supported` 行，按 VNDB 去重 | 已收录 |
-| `CATSYSTEM2` | [SIRENA-Core/ocs2](https://github.com/SIRENA-Core/ocs2) — `README.md` | 实测可玩作品 | 已收录（`minAppVersion` 为 `1.90`） |
+| `CATSYSTEM2` | [SIRENA-Core/RealCats2-Emberfall](https://github.com/SIRENA-Core/RealCats2-Emberfall) — `README.md` | 实测可玩作品 | 已收录（`minAppVersion` 为 `1.90`） |
 | `IKURAGDL` | [VienDesuPorting/ikuradroid](https://github.com/VienDesuPorting/ikuradroid) — `COMPATIBILITY.en.md` | 仅收可运行/可玩行 | 待主线接入（接入后需同步加入 `validate.py` 的 `ENGINES`） |
 
 ## 新增引擎

@@ -2711,8 +2711,16 @@
     },
     "CATSYSTEM2": {
       "minAppVersion": "1.90",
-      "source": "https://github.com/SIRENA-Core/ocs2/blob/fafa5c5a1ce38f01bee87990765120a971abdabc/README.md",
+      "source": "https://github.com/SIRENA-Core/RealCats2-Emberfall/blob/9b5dfba13995aa83a77ccdc3598000af25f4acc7/README.md",
       "works": [
+        {
+          "title": "祝福のカンパネラ",
+          "latinTitle": "Shukufuku no Campanella",
+          "chineseTitle": "祝福的钟声",
+          "releaseYear": 2009,
+          "developer": "Windmill Oasis",
+          "vndbId": "v1337"
+        },
         {
           "title": "魔界天使ジブリール4",
           "latinTitle": "Makai Tenshi Djibril 4",
@@ -2770,6 +2778,14 @@
           "vndbId": "v14896"
         },
         {
+          "title": "アイドル魔法少女ちるちる☆みちる",
+          "latinTitle": "Idol Mahou Shoujo Chiruchiru ☆ Michiru",
+          "chineseTitle": "偶像魔法少女小满☆满",
+          "releaseYear": 2014,
+          "developer": "Frontwing",
+          "vndbId": "v14973"
+        },
+        {
           "title": "アマカノ",
           "latinTitle": "Amakano",
           "chineseTitle": null,
@@ -2802,6 +2818,14 @@
           "vndbId": "v18831"
         },
         {
+          "title": "ウィザーズコンプレックス",
+          "latinTitle": "Wizards Complex",
+          "chineseTitle": null,
+          "releaseYear": 2016,
+          "developer": "Windmill Oasis",
+          "vndbId": "v18477"
+        },
+        {
           "title": "ISLAND",
           "latinTitle": "ISLAND",
           "chineseTitle": "ISLAND",
@@ -2818,12 +2842,28 @@
           "vndbId": "v19737"
         },
         {
+          "title": "アマカノ+",
+          "latinTitle": "Amakano+",
+          "chineseTitle": null,
+          "releaseYear": 2016,
+          "developer": "Azarashi Soft",
+          "vndbId": "v19810"
+        },
+        {
           "title": "ニュートンと林檎の樹",
           "latinTitle": "Newton to Ringo no Ki",
           "chineseTitle": "牛顿与苹果树",
           "releaseYear": 2017,
           "developer": "Laplacian",
           "vndbId": "v20330"
+        },
+        {
+          "title": "アマカノ～Second Season～＋",
+          "latinTitle": "Amakano ~Second Season~+",
+          "chineseTitle": null,
+          "releaseYear": 2017,
+          "developer": "Azarashi Soft",
+          "vndbId": "v21675"
         },
         {
           "title": "恋ニ、甘味ヲソエテ２",
@@ -2848,6 +2888,14 @@
           "releaseYear": 2020,
           "developer": "Azarashi Soft",
           "vndbId": "v26307"
+        },
+        {
+          "title": "うちの主は妖怪の常識を知らない",
+          "latinTitle": "Uchi no Aruji wa Youkai no Joushiki o Shiranai",
+          "chineseTitle": "我家大小姐不懂妖怪的常识",
+          "releaseYear": 2021,
+          "developer": "Azarashi Soft+1",
+          "vndbId": "v29246"
         },
         {
           "title": "人類最強性欲の嫁の実家",
@@ -2880,6 +2928,14 @@
           "releaseYear": 2023,
           "developer": "BaseSon",
           "vndbId": "v31817"
+        },
+        {
+          "title": "戦国†恋姫BRAVE壱 ～四国の鬼若子、長曾我部編～",
+          "latinTitle": "Sengoku † Koihime BRAVE Ichi ~Shikoku no Oniwakago, Chousokabe Hen~",
+          "chineseTitle": null,
+          "releaseYear": 2024,
+          "developer": "BaseSon",
+          "vndbId": "v50520"
         }
       ]
     }

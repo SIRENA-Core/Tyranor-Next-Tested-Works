@@ -19,7 +19,7 @@
 | --- | --- | --- | --- | --- | --- |
 | `AGE` | 外置模块 | `https://github.com/SIRENA-Core/Tyranor-Next-AGE` | `README.md` | 实测通过作品 | 已接入 |
 | `AI5WIN` | 外置模块 | `https://github.com/SIRENA-Core/Tyranor-Next-AI5WIN` | `CHANGELOG.md` | 实测通过作品 | 已接入 |
-| `CATSYSTEM2` | 内置原生（`ocs2`） | `https://github.com/SIRENA-Core/ocs2` | `README.md` | 实测可玩作品 | 已接入（保留 `minAppVersion` 为 `1.90`） |
+| `CATSYSTEM2` | 内置原生（`ocs2`） | `https://github.com/SIRENA-Core/RealCats2-Emberfall` | `README.md` | 实测可玩作品 | 已接入（保留 `minAppVersion` 为 `1.90`） |
 | `CMVS` | 外置模块 | `https://github.com/Weiss-UltimateSavior/cmvs-rs` | `docs/games/README.md` | 已适配可运行作品；**排除**「仅基础档案，尚未适配运行」 | 已接入 |
 | `IMPACTO` | 外置模块 | `https://github.com/SIRENA-Core/Tyranor-Next-MAGES` | `README.md` | 实测通过作品 | 已接入 |
 | `MAJIRO` | 外置模块 | `https://github.com/SIRENA-Core/Tyranor-Next-Majiro` | `README.md` | 实测通过作品 | 已接入 |
